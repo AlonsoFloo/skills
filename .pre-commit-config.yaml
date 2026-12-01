@@ -8,6 +8,7 @@ exclude: |
     | \.agents/hooks.json
     | \.agents/hooks/
     | \.agents/mcp_config.json
+    | \.agents/plugins/
     | \.opencode/agents/
     | \.opencode/commands/
     | opencode.json
@@ -15,6 +16,7 @@ exclude: |
     | \.github/hooks/
     | \.github/prompts/
     | \.github/mcp.json
+    | \.github/copilot/
     | \.claude/
   )
 repos:

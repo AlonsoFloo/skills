@@ -18,6 +18,11 @@ targets:
 includes: auto
 
 dependencies:
+  mcp:
+    - name: kotlinlang
+      registry: false
+      transport: http
+      url: https://mcp.kotlinlang.org/mcp
   apm:
     # Kotlin development best practices and Kotlin-specific agent guidance.
     - Kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills#main
