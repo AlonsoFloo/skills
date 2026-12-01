@@ -25,16 +25,12 @@ dependencies:
       url: https://mcp.kotlinlang.org/mcp
   apm:
     # Kotlin development best practices and Kotlin-specific agent guidance.
-    - Kotlin/kotlin-agent-skills/skills/kotlin-backend-jpa-entity-mapping#087f5689c1934135ed58718cdf524525e452b7e9 # main
-    - Kotlin/kotlin-agent-skills/skills/kotlin-tooling-agp9-migration#087f5689c1934135ed58718cdf524525e452b7e9 # main
-    - Kotlin/kotlin-agent-skills/skills/kotlin-tooling-cocoapods-spm-migration#087f5689c1934135ed58718cdf524525e452b7e9 # main
-    - Kotlin/kotlin-agent-skills/skills/kotlin-tooling-gradle-to-kotlin-toolchain-plugin#087f5689c1934135ed58718cdf524525e452b7e9 # main
-    - Kotlin/kotlin-agent-skills/skills/kotlin-tooling-gradle-to-kotlin-toolchain-project#087f5689c1934135ed58718cdf524525e452b7e9 # main
-    - Kotlin/kotlin-agent-skills/skills/kotlin-tooling-immutable-collections-0-5-x-migration#087f5689c1934135ed58718cdf524525e452b7e9 # main
-    - Kotlin/kotlin-agent-skills/skills/kotlin-tooling-java-to-kotlin#087f5689c1934135ed58718cdf524525e452b7e9 # main
-    - Kotlin/kotlin-agent-skills/skills/kotlin-tooling-kotlin-toolchain#087f5689c1934135ed58718cdf524525e452b7e9 # main
-    - Kotlin/kotlin-agent-skills/skills/kotlin-tooling-kotlin-toolchain-plugin-authoring#087f5689c1934135ed58718cdf524525e452b7e9 # main
-    - Kotlin/kotlin-agent-skills/skills/kotlin-tooling-native-build-performance#087f5689c1934135ed58718cdf524525e452b7e9 # main
+    # Whole plugin on main; skills: ["*"] deploys its skills loose in .claude/skills
+    # (APM 0.39+ would otherwise install it as a native plugin).
+    - git: Kotlin/kotlin-agent-skills
+      path: plugins/kotlin-agent-skills
+      ref: main
+      skills: ["*"]
 
     # Android development skills and best practices.
     # Repo format weird, have to load manually from the skills folder, since the root repo is not a skill.
