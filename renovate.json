@@ -48,12 +48,6 @@
         "pinDigests": false
       },
       {
-        "description": "Kotlin agent skills have no tags: follow main, do not pin a digest",
-        "matchManagers": ["apm"],
-        "matchPackageNames": ["Kotlin/kotlin-agent-skills"],
-        "pinDigests": false
-      },
-      {
         "matchUpdateTypes": ["patch"],
         "matchManagers": ["npm", "pip_requirements", "dockerfile", "docker-compose"],
         "groupName": "patch dependencies (automerge)",
