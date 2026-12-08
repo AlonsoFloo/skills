@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.11.3](https://github.com/AlonsoFloo/skills/compare/v2.11.2...v2.11.3) (2026-12-08)
+
+
+### Bug Fixes
+
+* **apm:** AI. install Kotlin as a native plugin and ship .agents/skills for APM 0.39.0 ([#103](https://github.com/AlonsoFloo/skills/issues/103)) ([3a95002](https://github.com/AlonsoFloo/skills/commit/3a950020c2431b0ee07abac18ec68dd33771d765))
+
 ## [2.11.2](https://github.com/AlonsoFloo/skills/compare/v2.11.1...v2.11.2) (2026-11-22)
 
 
