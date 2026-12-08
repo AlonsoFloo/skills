@@ -9,8 +9,8 @@ dependencies:
 - repo_url: android/skills
   name: appfunctions
   host: github.com
-  resolved_commit: 5815d27fda564aa9f07ebdcb5e57ed3e8d904e0d
-  resolved_ref: 5815d27fda564aa9f07ebdcb5e57ed3e8d904e0d
+  resolved_commit: 7f7b21730a605d112ca9f79b6e40105ce7b670ee
+  resolved_ref: 7f7b21730a605d112ca9f79b6e40105ce7b670ee
   version: unknown
   virtual_path: device-ai/appfunctions
   is_virtual: true
@@ -36,22 +36,22 @@ dependencies:
   - .claude/skills/appfunctions/references/migrate-to-service-entry-point.md
   deployed_file_hashes:
     .agents/skills/appfunctions/LICENSE.txt: sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd
-    .agents/skills/appfunctions/SKILL.md: sha256:161a64851884046163d5501db6b9932110ce81458098689262b79b3ed09f437d
-    .agents/skills/appfunctions/references/adb-interaction-testing.md: sha256:6fe6114a38d9edd48c1c5dca20b80157d2074f20edb67d0faaf75877e0d43ee9
+    .agents/skills/appfunctions/SKILL.md: sha256:6fa1052875077ccba4ffec12bc86a79b30eda73e22a99e3aa65b8848c627fe34
+    .agents/skills/appfunctions/references/adb-interaction-testing.md: sha256:e777be85478ac6eae4c905829410bf7f55c50cb47016a9f89c9cd0277db10d79
     .agents/skills/appfunctions/references/context.md: sha256:758c07a9439b3ebc5ab0b3c7093008f1524d1c8a895eb2b3cfb9be4aadc68e0b
     .agents/skills/appfunctions/references/feature-discovery-analysis.md: sha256:83950e0d821e934c810055f7559edbf07a04c1d9dd0933a01e1520b7707d7e54
-    .agents/skills/appfunctions/references/implementation-configuration.md: sha256:031ea2bde57ae6a967f77cffa2f1191287a743f95483cc69577df960e867e4bc
-    .agents/skills/appfunctions/references/kdoc-refinement-optimization.md: sha256:926bc1a83e982d8ff71d4c616a63694fde09b497990d8d40b87f9730f63fa896
-    .agents/skills/appfunctions/references/migrate-to-service-entry-point.md: sha256:159599491e62df27c7bc750e467ef043b976e43fd70ea4cdece092e86bc4f93e
+    .agents/skills/appfunctions/references/implementation-configuration.md: sha256:cac116ac050baaa6b51c2fb92dbd0c2710f29b255bb7f56e3bf65e3834ad7d14
+    .agents/skills/appfunctions/references/kdoc-refinement-optimization.md: sha256:caf012d7c91e3ee28fc1a857a4d225444f40615cf767efdcbc7d9ee8e9a90bd0
+    .agents/skills/appfunctions/references/migrate-to-service-entry-point.md: sha256:3da86959034f110eb2447d2284ae884b23d1b026d45af0ded7d9dc312cb0478d
     .claude/skills/appfunctions/LICENSE.txt: sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd
-    .claude/skills/appfunctions/SKILL.md: sha256:161a64851884046163d5501db6b9932110ce81458098689262b79b3ed09f437d
-    .claude/skills/appfunctions/references/adb-interaction-testing.md: sha256:6fe6114a38d9edd48c1c5dca20b80157d2074f20edb67d0faaf75877e0d43ee9
+    .claude/skills/appfunctions/SKILL.md: sha256:6fa1052875077ccba4ffec12bc86a79b30eda73e22a99e3aa65b8848c627fe34
+    .claude/skills/appfunctions/references/adb-interaction-testing.md: sha256:e777be85478ac6eae4c905829410bf7f55c50cb47016a9f89c9cd0277db10d79
     .claude/skills/appfunctions/references/context.md: sha256:758c07a9439b3ebc5ab0b3c7093008f1524d1c8a895eb2b3cfb9be4aadc68e0b
     .claude/skills/appfunctions/references/feature-discovery-analysis.md: sha256:83950e0d821e934c810055f7559edbf07a04c1d9dd0933a01e1520b7707d7e54
-    .claude/skills/appfunctions/references/implementation-configuration.md: sha256:031ea2bde57ae6a967f77cffa2f1191287a743f95483cc69577df960e867e4bc
-    .claude/skills/appfunctions/references/kdoc-refinement-optimization.md: sha256:926bc1a83e982d8ff71d4c616a63694fde09b497990d8d40b87f9730f63fa896
-    .claude/skills/appfunctions/references/migrate-to-service-entry-point.md: sha256:159599491e62df27c7bc750e467ef043b976e43fd70ea4cdece092e86bc4f93e
-  content_hash: sha256:22e14529eaef3a147915e11933acd74c41e68075462b322ae158fd720348b212
+    .claude/skills/appfunctions/references/implementation-configuration.md: sha256:cac116ac050baaa6b51c2fb92dbd0c2710f29b255bb7f56e3bf65e3834ad7d14
+    .claude/skills/appfunctions/references/kdoc-refinement-optimization.md: sha256:caf012d7c91e3ee28fc1a857a4d225444f40615cf767efdcbc7d9ee8e9a90bd0
+    .claude/skills/appfunctions/references/migrate-to-service-entry-point.md: sha256:3da86959034f110eb2447d2284ae884b23d1b026d45af0ded7d9dc312cb0478d
+  content_hash: sha256:d1adb4f9856b8174aa2eed20ac1d5e9d574b141d9d183a6a96888e209ab69bba
   carried_licenses:
   - path: LICENSE.txt
     source: LICENSE.txt
@@ -59,8 +59,8 @@ dependencies:
 - repo_url: android/skills
   name: android-cli
   host: github.com
-  resolved_commit: 5815d27fda564aa9f07ebdcb5e57ed3e8d904e0d
-  resolved_ref: 5815d27fda564aa9f07ebdcb5e57ed3e8d904e0d
+  resolved_commit: 7f7b21730a605d112ca9f79b6e40105ce7b670ee
+  resolved_ref: 7f7b21730a605d112ca9f79b6e40105ce7b670ee
   version: unknown
   virtual_path: devtools/android-cli
   is_virtual: true
@@ -74,10 +74,10 @@ dependencies:
   - .claude/skills/android-cli/SKILL.md
   deployed_file_hashes:
     .agents/skills/android-cli/LICENSE.txt: sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd
-    .agents/skills/android-cli/SKILL.md: sha256:2d35bb178b30581a9d4a31c30cf4895861a095863a9d8434a134fd10c2fca0b3
+    .agents/skills/android-cli/SKILL.md: sha256:d53f24079877c8fc69b7a6115a77a76c8c7f40716ba089fd738c10514bf11d4c
     .claude/skills/android-cli/LICENSE.txt: sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd
-    .claude/skills/android-cli/SKILL.md: sha256:2d35bb178b30581a9d4a31c30cf4895861a095863a9d8434a134fd10c2fca0b3
-  content_hash: sha256:52b5a17a62c963db1aecfa1d67019fef1700a4b340d0f087545ef90bf8edc4cc
+    .claude/skills/android-cli/SKILL.md: sha256:d53f24079877c8fc69b7a6115a77a76c8c7f40716ba089fd738c10514bf11d4c
+  content_hash: sha256:3a1e19ad214c4ed0bd0ee4c7e5c5da06b19f1e729f99214c66c30007ab1d1b52
   carried_licenses:
   - path: LICENSE.txt
     source: LICENSE.txt
@@ -85,8 +85,8 @@ dependencies:
 - repo_url: android/skills
   name: restore-credentials
   host: github.com
-  resolved_commit: 5815d27fda564aa9f07ebdcb5e57ed3e8d904e0d
-  resolved_ref: 5815d27fda564aa9f07ebdcb5e57ed3e8d904e0d
+  resolved_commit: 7f7b21730a605d112ca9f79b6e40105ce7b670ee
+  resolved_ref: 7f7b21730a605d112ca9f79b6e40105ce7b670ee
   version: unknown
   virtual_path: identity/restore-credentials
   is_virtual: true
@@ -110,20 +110,20 @@ dependencies:
   - .claude/skills/restore-credentials/references/android/studio/preview/backup-restore-testing.md
   deployed_file_hashes:
     .agents/skills/restore-credentials/LICENSE.txt: sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd
-    .agents/skills/restore-credentials/SKILL.md: sha256:c594f1a914f55d7661005bd328bf3b0f7094a806ed88de22c70a84b402fc4828
-    .agents/skills/restore-credentials/references/android/guide/topics/manifest/application-element.md: sha256:4ae9445ff82dcbad38ba2a118d71d17ef844727639a93a281041e1117b2c7e59
-    .agents/skills/restore-credentials/references/android/identity/passkeys/create-passkeys.md: sha256:c96a08a2ef4ed3312ae05547dd5a28492755cfaf1cc395bc5f50376f151757e1
-    .agents/skills/restore-credentials/references/android/identity/passkeys/sign-in-with-passkeys.md: sha256:04e21eaf82b230e200c1aea9e660566470484fd5a4d6383a2c0fb91f5451e608
+    .agents/skills/restore-credentials/SKILL.md: sha256:206c4b7941c19d4a4e1fd08bba68c57179c7dace9b70ff4c6afc2fba25b7e75c
+    .agents/skills/restore-credentials/references/android/guide/topics/manifest/application-element.md: sha256:705edd0c9736d4ef5a4fad75bb01e17407e55e886fcb4177cca62e14b180c2d4
+    .agents/skills/restore-credentials/references/android/identity/passkeys/create-passkeys.md: sha256:18036688e09565dae5b4d8ef84bcaac65881be5f83dc2f4134df4c06043ce213
+    .agents/skills/restore-credentials/references/android/identity/passkeys/sign-in-with-passkeys.md: sha256:dae6184cfc096771b99fa39eb928e03671e983aa462770b52c18fe70dc986c7d
     .agents/skills/restore-credentials/references/android/identity/sign-in/test-restore-credentials.md: sha256:d9900986f8a5b40eb217c76a133378cfafcc1c0e61581805949bac306fa373e7
-    .agents/skills/restore-credentials/references/android/studio/preview/backup-restore-testing.md: sha256:6396046be55a7015816b11b58a3a4a8dc6408efa5f39c0c312b60aa581629e3d
+    .agents/skills/restore-credentials/references/android/studio/preview/backup-restore-testing.md: sha256:a34abe3168610390aa0a0efe9435684df85d265a25a67fc3668de5aa03f6c71a
     .claude/skills/restore-credentials/LICENSE.txt: sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd
-    .claude/skills/restore-credentials/SKILL.md: sha256:c594f1a914f55d7661005bd328bf3b0f7094a806ed88de22c70a84b402fc4828
-    .claude/skills/restore-credentials/references/android/guide/topics/manifest/application-element.md: sha256:4ae9445ff82dcbad38ba2a118d71d17ef844727639a93a281041e1117b2c7e59
-    .claude/skills/restore-credentials/references/android/identity/passkeys/create-passkeys.md: sha256:c96a08a2ef4ed3312ae05547dd5a28492755cfaf1cc395bc5f50376f151757e1
-    .claude/skills/restore-credentials/references/android/identity/passkeys/sign-in-with-passkeys.md: sha256:04e21eaf82b230e200c1aea9e660566470484fd5a4d6383a2c0fb91f5451e608
+    .claude/skills/restore-credentials/SKILL.md: sha256:206c4b7941c19d4a4e1fd08bba68c57179c7dace9b70ff4c6afc2fba25b7e75c
+    .claude/skills/restore-credentials/references/android/guide/topics/manifest/application-element.md: sha256:705edd0c9736d4ef5a4fad75bb01e17407e55e886fcb4177cca62e14b180c2d4
+    .claude/skills/restore-credentials/references/android/identity/passkeys/create-passkeys.md: sha256:18036688e09565dae5b4d8ef84bcaac65881be5f83dc2f4134df4c06043ce213
+    .claude/skills/restore-credentials/references/android/identity/passkeys/sign-in-with-passkeys.md: sha256:dae6184cfc096771b99fa39eb928e03671e983aa462770b52c18fe70dc986c7d
     .claude/skills/restore-credentials/references/android/identity/sign-in/test-restore-credentials.md: sha256:d9900986f8a5b40eb217c76a133378cfafcc1c0e61581805949bac306fa373e7
-    .claude/skills/restore-credentials/references/android/studio/preview/backup-restore-testing.md: sha256:6396046be55a7015816b11b58a3a4a8dc6408efa5f39c0c312b60aa581629e3d
-  content_hash: sha256:0593b5c946a2e2666335a3133baa663e863b1585a177df3b19b2c04d1e14f1f1
+    .claude/skills/restore-credentials/references/android/studio/preview/backup-restore-testing.md: sha256:a34abe3168610390aa0a0efe9435684df85d265a25a67fc3668de5aa03f6c71a
+  content_hash: sha256:53435ae66c59f4c4f2f51de89c1d3869a966f8455d223afe083638afc88db192
   carried_licenses:
   - path: LICENSE.txt
     source: LICENSE.txt
@@ -131,8 +131,8 @@ dependencies:
 - repo_url: android/skills
   name: adaptive
   host: github.com
-  resolved_commit: 5815d27fda564aa9f07ebdcb5e57ed3e8d904e0d
-  resolved_ref: 5815d27fda564aa9f07ebdcb5e57ed3e8d904e0d
+  resolved_commit: 7f7b21730a605d112ca9f79b6e40105ce7b670ee
+  resolved_ref: 7f7b21730a605d112ca9f79b6e40105ce7b670ee
   version: unknown
   virtual_path: jetpack-compose/adaptive
   is_virtual: true
@@ -178,42 +178,42 @@ dependencies:
   - .claude/skills/adaptive/references/tooltips.md
   deployed_file_hashes:
     .agents/skills/adaptive/LICENSE.txt: sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd
-    .agents/skills/adaptive/SKILL.md: sha256:c1e674393d0ea57d04349f8ec85df5b7e043d4ea1cbbe5b0c5989ac3dac456a1
+    .agents/skills/adaptive/SKILL.md: sha256:227fc8711d21c27b4b299458ce93d46b68d38a39b67b65206c18b6f673364e59
     .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/container-behavior.md: sha256:7a33b15b827dbf21557a2ac808d3e0c2653cf33cc4c58277f2eb94ebfa41aa5f
-    .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/get-started.md: sha256:3f9cd51f4de0096cc33d926a3b0870cf1230ea51ea10b2778a9c79abe382f143
-    .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/index.md: sha256:952ca4608d36dcb0db9a36aed865f9cdb5e85583480cd85e9e364327be460ecb
+    .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/get-started.md: sha256:273f6aebbe5cf69762c8a785964ae6542f79979273689d747da5596ea8e26124
+    .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/index.md: sha256:358888f6f177d4442f308a0e34a094b9913aa8ff7aa0919055a4266dcc0389a0
     .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/item-behavior.md: sha256:94e894a59857662ed784913774a4d0c5bcec7d16468c4c910962a7d806a0e562
     .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/grid/container-properties.md: sha256:fb12005053f5f040c26c5b74a93c11825d5a27f1802ec7748859b24ee2c030c7
-    .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/grid/get-started.md: sha256:332cc50dbb916ab4a2a7f5cf2ce91e73eeb5142204377192ef05ccd8e36c6731
+    .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/grid/get-started.md: sha256:b7d8efa73a7068f0aa924d20282eadf56fca60d6444dd1d90f00d89ee5e80fb0
     .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/grid/index.md: sha256:f6fb9a8d962dc7053fa5a1a20234d96fd0eeb9d4252fc98c40826353816815ab
     .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/grid/item-properties.md: sha256:ef0a67039918022d01ac26983b3cc06c798050736d42ffe692c98e3c4517b45a
-    .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/mediaquery/index.md: sha256:1e79df59c053569d5376a618c414b793670fdf35e337d7c8aecce81bf09f90d7
+    .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/mediaquery/index.md: sha256:5509e475a54433dfe105b3c8ed7a3bc9e25b3fbd5082fc5eb27019ae3475be79
     .agents/skills/adaptive/references/android/guide/navigation/navigation-3/recipes/material-listdetail.md: sha256:e4781cf0fc691f92c202400a07ebc80424666681f9547e757f660388252cdb29
     .agents/skills/adaptive/references/android/guide/navigation/navigation-3/save-state.md: sha256:88f4e8e8831368f58fba9dc28f2cb40a0dcf0a627df5c09eb5b2a837486f9d6f
-    .agents/skills/adaptive/references/android/studio/preview/compose-screenshot-testing-with-testsuites.md: sha256:4b4ada7a50201bcf9ab90b0d9f00cc2ceb16513d1de7f63c12d634318a2ec20d
+    .agents/skills/adaptive/references/android/studio/preview/compose-screenshot-testing-with-testsuites.md: sha256:0761c0c972aa4e995b0ecf43b6d96bc2ff302529500705e6c4aff67fef52de5f
     .agents/skills/adaptive/references/custom_cursors.md: sha256:a6673e5540ea54e73c871a1e28e47c73b5f8e7cbc5a28bde18acd8ff3d6fd2fe
     .agents/skills/adaptive/references/foldable-tabletop.md: sha256:5133e364ce466df05a3c012565f237b6fa27f853dbc92d2d65982045c20f2a79
     .agents/skills/adaptive/references/keyboard_shortcuts.md: sha256:72c2876b4c805f00b00c948f00f0e41d9a3d2c9207a38262f45cd2ab03327513
     .agents/skills/adaptive/references/tooltips.md: sha256:c87d96b2da4488cbbfd097a25a6b4557c48de055df96c7602bd7cb2966d2e4e9
     .claude/skills/adaptive/LICENSE.txt: sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd
-    .claude/skills/adaptive/SKILL.md: sha256:c1e674393d0ea57d04349f8ec85df5b7e043d4ea1cbbe5b0c5989ac3dac456a1
+    .claude/skills/adaptive/SKILL.md: sha256:227fc8711d21c27b4b299458ce93d46b68d38a39b67b65206c18b6f673364e59
     .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/container-behavior.md: sha256:7a33b15b827dbf21557a2ac808d3e0c2653cf33cc4c58277f2eb94ebfa41aa5f
-    .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/get-started.md: sha256:3f9cd51f4de0096cc33d926a3b0870cf1230ea51ea10b2778a9c79abe382f143
-    .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/index.md: sha256:952ca4608d36dcb0db9a36aed865f9cdb5e85583480cd85e9e364327be460ecb
+    .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/get-started.md: sha256:273f6aebbe5cf69762c8a785964ae6542f79979273689d747da5596ea8e26124
+    .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/index.md: sha256:358888f6f177d4442f308a0e34a094b9913aa8ff7aa0919055a4266dcc0389a0
     .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/item-behavior.md: sha256:94e894a59857662ed784913774a4d0c5bcec7d16468c4c910962a7d806a0e562
     .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/grid/container-properties.md: sha256:fb12005053f5f040c26c5b74a93c11825d5a27f1802ec7748859b24ee2c030c7
-    .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/grid/get-started.md: sha256:332cc50dbb916ab4a2a7f5cf2ce91e73eeb5142204377192ef05ccd8e36c6731
+    .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/grid/get-started.md: sha256:b7d8efa73a7068f0aa924d20282eadf56fca60d6444dd1d90f00d89ee5e80fb0
     .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/grid/index.md: sha256:f6fb9a8d962dc7053fa5a1a20234d96fd0eeb9d4252fc98c40826353816815ab
     .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/grid/item-properties.md: sha256:ef0a67039918022d01ac26983b3cc06c798050736d42ffe692c98e3c4517b45a
-    .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/mediaquery/index.md: sha256:1e79df59c053569d5376a618c414b793670fdf35e337d7c8aecce81bf09f90d7
+    .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/mediaquery/index.md: sha256:5509e475a54433dfe105b3c8ed7a3bc9e25b3fbd5082fc5eb27019ae3475be79
     .claude/skills/adaptive/references/android/guide/navigation/navigation-3/recipes/material-listdetail.md: sha256:e4781cf0fc691f92c202400a07ebc80424666681f9547e757f660388252cdb29
     .claude/skills/adaptive/references/android/guide/navigation/navigation-3/save-state.md: sha256:88f4e8e8831368f58fba9dc28f2cb40a0dcf0a627df5c09eb5b2a837486f9d6f
-    .claude/skills/adaptive/references/android/studio/preview/compose-screenshot-testing-with-testsuites.md: sha256:4b4ada7a50201bcf9ab90b0d9f00cc2ceb16513d1de7f63c12d634318a2ec20d
+    .claude/skills/adaptive/references/android/studio/preview/compose-screenshot-testing-with-testsuites.md: sha256:0761c0c972aa4e995b0ecf43b6d96bc2ff302529500705e6c4aff67fef52de5f
     .claude/skills/adaptive/references/custom_cursors.md: sha256:a6673e5540ea54e73c871a1e28e47c73b5f8e7cbc5a28bde18acd8ff3d6fd2fe
     .claude/skills/adaptive/references/foldable-tabletop.md: sha256:5133e364ce466df05a3c012565f237b6fa27f853dbc92d2d65982045c20f2a79
     .claude/skills/adaptive/references/keyboard_shortcuts.md: sha256:72c2876b4c805f00b00c948f00f0e41d9a3d2c9207a38262f45cd2ab03327513
     .claude/skills/adaptive/references/tooltips.md: sha256:c87d96b2da4488cbbfd097a25a6b4557c48de055df96c7602bd7cb2966d2e4e9
-  content_hash: sha256:dc44a9d698b0587535e4917d7cfaf7085c37b26dc484b88390867bb14a507629
+  content_hash: sha256:7b1131e957e55f3dace67643873a0a57e6cfc8ac313e842ff0833565d66ae4a6
   carried_licenses:
   - path: LICENSE.txt
     source: LICENSE.txt
@@ -221,8 +221,8 @@ dependencies:
 - repo_url: android/skills
   name: jetpack-compose-performance
   host: github.com
-  resolved_commit: 5815d27fda564aa9f07ebdcb5e57ed3e8d904e0d
-  resolved_ref: 5815d27fda564aa9f07ebdcb5e57ed3e8d904e0d
+  resolved_commit: 7f7b21730a605d112ca9f79b6e40105ce7b670ee
+  resolved_ref: 7f7b21730a605d112ca9f79b6e40105ce7b670ee
   version: unknown
   virtual_path: jetpack-compose/jetpack-compose-performance
   is_virtual: true
@@ -254,28 +254,28 @@ dependencies:
   - .claude/skills/jetpack-compose-performance/references/state-and-stability.md
   deployed_file_hashes:
     .agents/skills/jetpack-compose-performance/LICENSE.txt: sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd
-    .agents/skills/jetpack-compose-performance/SKILL.md: sha256:a1680a1ae079faa47fc706bf034b88d4c4c4903dfa4187e98e0af8b056e1848b
+    .agents/skills/jetpack-compose-performance/SKILL.md: sha256:65d71d1b946670fb80af4c6b9d302a469eaa344b9543ada39d007164e8cbf0d0
     .agents/skills/jetpack-compose-performance/references/android/develop/ui/compose/custom-modifiers.md: sha256:b4ede8f37dc56c54f3621a5ad21f91a649450a9854bc1bacc1a24eb65fe31b38
     .agents/skills/jetpack-compose-performance/references/android/develop/ui/compose/performance/backwards-write.md: sha256:e9b5b1afa36dca37f9548a8d706cc8474b3f03e61bc77037dfa6ab7b1a2169b7
-    .agents/skills/jetpack-compose-performance/references/android/develop/ui/compose/performance/stability/strongskipping.md: sha256:3a69e68553d6d628e8787b3e499766798e73d86779a149c800fff7bb4340cce4
+    .agents/skills/jetpack-compose-performance/references/android/develop/ui/compose/performance/stability/strongskipping.md: sha256:2b9a119e62a7ca476cc0321db268141ce543510e76a44d71aaf81d6e71cc0b89
     .agents/skills/jetpack-compose-performance/references/animation.md: sha256:fe21a3bc55b85b807e3655f427f00e3898a7a0da0590a9fe2825a20d43e440fe
     .agents/skills/jetpack-compose-performance/references/effects-and-threading.md: sha256:4a612526c8e9d28d26fb51b1d942d1b34a1fa2316dfe43d2869206dda49bbfa3
     .agents/skills/jetpack-compose-performance/references/graphics-performance.md: sha256:3dc5881c2fb8eb4bcbf59b410008d995321a5fd2583e98194ee42407bdb7d266
     .agents/skills/jetpack-compose-performance/references/layouts.md: sha256:619da0bd169a2a2c1b7e99868ab358a3be8c06f25f2bef0dd15353670ce12c06
     .agents/skills/jetpack-compose-performance/references/lazy-layouts.md: sha256:68a0a4f43d311e4d57238ce745d0de775b1948748ab462608d5cbfe8f07b9bfe
-    .agents/skills/jetpack-compose-performance/references/state-and-stability.md: sha256:46aff96f166d19d1b2f5510c35679a0efac4fe9f578b4a1e186f5017a696ba37
+    .agents/skills/jetpack-compose-performance/references/state-and-stability.md: sha256:6f6fc25867fcec92ddfc635f78e79c42e3a205df718f32159042e57c68edc2e5
     .claude/skills/jetpack-compose-performance/LICENSE.txt: sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd
-    .claude/skills/jetpack-compose-performance/SKILL.md: sha256:a1680a1ae079faa47fc706bf034b88d4c4c4903dfa4187e98e0af8b056e1848b
+    .claude/skills/jetpack-compose-performance/SKILL.md: sha256:65d71d1b946670fb80af4c6b9d302a469eaa344b9543ada39d007164e8cbf0d0
     .claude/skills/jetpack-compose-performance/references/android/develop/ui/compose/custom-modifiers.md: sha256:b4ede8f37dc56c54f3621a5ad21f91a649450a9854bc1bacc1a24eb65fe31b38
     .claude/skills/jetpack-compose-performance/references/android/develop/ui/compose/performance/backwards-write.md: sha256:e9b5b1afa36dca37f9548a8d706cc8474b3f03e61bc77037dfa6ab7b1a2169b7
-    .claude/skills/jetpack-compose-performance/references/android/develop/ui/compose/performance/stability/strongskipping.md: sha256:3a69e68553d6d628e8787b3e499766798e73d86779a149c800fff7bb4340cce4
+    .claude/skills/jetpack-compose-performance/references/android/develop/ui/compose/performance/stability/strongskipping.md: sha256:2b9a119e62a7ca476cc0321db268141ce543510e76a44d71aaf81d6e71cc0b89
     .claude/skills/jetpack-compose-performance/references/animation.md: sha256:fe21a3bc55b85b807e3655f427f00e3898a7a0da0590a9fe2825a20d43e440fe
     .claude/skills/jetpack-compose-performance/references/effects-and-threading.md: sha256:4a612526c8e9d28d26fb51b1d942d1b34a1fa2316dfe43d2869206dda49bbfa3
     .claude/skills/jetpack-compose-performance/references/graphics-performance.md: sha256:3dc5881c2fb8eb4bcbf59b410008d995321a5fd2583e98194ee42407bdb7d266
     .claude/skills/jetpack-compose-performance/references/layouts.md: sha256:619da0bd169a2a2c1b7e99868ab358a3be8c06f25f2bef0dd15353670ce12c06
     .claude/skills/jetpack-compose-performance/references/lazy-layouts.md: sha256:68a0a4f43d311e4d57238ce745d0de775b1948748ab462608d5cbfe8f07b9bfe
-    .claude/skills/jetpack-compose-performance/references/state-and-stability.md: sha256:46aff96f166d19d1b2f5510c35679a0efac4fe9f578b4a1e186f5017a696ba37
-  content_hash: sha256:58778a9f7d8a532cec93702954cec42dccc1c8c2445b642b084294795ab9d7fb
+    .claude/skills/jetpack-compose-performance/references/state-and-stability.md: sha256:6f6fc25867fcec92ddfc635f78e79c42e3a205df718f32159042e57c68edc2e5
+  content_hash: sha256:632f1ea29bf916cab69deb13b83192b30e687f517f7c83d0d862c874e89684c7
   carried_licenses:
   - path: LICENSE.txt
     source: LICENSE.txt
@@ -283,8 +283,8 @@ dependencies:
 - repo_url: android/skills
   name: navigation-3
   host: github.com
-  resolved_commit: 5815d27fda564aa9f07ebdcb5e57ed3e8d904e0d
-  resolved_ref: 5815d27fda564aa9f07ebdcb5e57ed3e8d904e0d
+  resolved_commit: 7f7b21730a605d112ca9f79b6e40105ce7b670ee
+  resolved_ref: 7f7b21730a605d112ca9f79b6e40105ce7b670ee
   version: unknown
   virtual_path: navigation/navigation-3
   is_virtual: true
@@ -352,9 +352,9 @@ dependencies:
   - .claude/skills/navigation-3/references/android/guide/navigation/type-safe-destinations.md
   deployed_file_hashes:
     .agents/skills/navigation-3/LICENSE.txt: sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd
-    .agents/skills/navigation-3/SKILL.md: sha256:da661728611eb5b0e474128ee8aeb926ac916e5ceff3589310e3916da0df9cc3
+    .agents/skills/navigation-3/SKILL.md: sha256:643d7834438dfa1c9980a4d08b1ffd2ee6bf0c31a409820ba43fb2b1abeb229e
     .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/index.md: sha256:a6170dc40e2769e1034d51a5021b0b6dbc5df9bc9d9bbcae3c576a0647d0b6cf
-    .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/migration-guide.md: sha256:9dc0676a5066ae09359e31fdb7e55fb98fd6ebb22e2ab9d7f111bc26aec46e50
+    .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/migration-guide.md: sha256:ca7f07885c94e83609b1dfd5faebdf5e442c21b8f5c3928dd88e8bb13a014c7c
     .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/animations.md: sha256:50c54d09fe14cb28f27d02cd9aaad4204dfe975a14bc8292b0bd40f61ad5300d
     .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/basic.md: sha256:f96b02408f311d07c8df16c1867e25598c4bcc1794b52aaaa290a3b377727495
     .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/basicdsl.md: sha256:d077507172cbf9ed6916899ef2d17b5f9aebcc9d3b46d51725d30166949daa14
@@ -379,11 +379,11 @@ dependencies:
     .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/results-state.md: sha256:17fbf45258b3c928e300adfa07ec320ffbd591e3209236499c74bbb736a1acec
     .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/scenes-listdetail.md: sha256:2a19b4d03973c179eb4e4be8f95f9b728af34b55015619dde73dcd72af916e8c
     .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/scenes-twopane.md: sha256:d0cb99ae3054cf463a598fd348d3d9a07aa4b6805ab22121bdc11561a60b1f64
-    .agents/skills/navigation-3/references/android/guide/navigation/type-safe-destinations.md: sha256:ad5f13e3d5ee1bc849d2da5941d4f99a3e2a5748d52fcdfde96d1bc21bf47acb
+    .agents/skills/navigation-3/references/android/guide/navigation/type-safe-destinations.md: sha256:38177e9be4bf6394252308a3751b980f4bd5ff197aa0152784e6356cb78ed3ce
     .claude/skills/navigation-3/LICENSE.txt: sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd
-    .claude/skills/navigation-3/SKILL.md: sha256:da661728611eb5b0e474128ee8aeb926ac916e5ceff3589310e3916da0df9cc3
+    .claude/skills/navigation-3/SKILL.md: sha256:643d7834438dfa1c9980a4d08b1ffd2ee6bf0c31a409820ba43fb2b1abeb229e
     .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/index.md: sha256:a6170dc40e2769e1034d51a5021b0b6dbc5df9bc9d9bbcae3c576a0647d0b6cf
-    .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/migration-guide.md: sha256:9dc0676a5066ae09359e31fdb7e55fb98fd6ebb22e2ab9d7f111bc26aec46e50
+    .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/migration-guide.md: sha256:ca7f07885c94e83609b1dfd5faebdf5e442c21b8f5c3928dd88e8bb13a014c7c
     .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/animations.md: sha256:50c54d09fe14cb28f27d02cd9aaad4204dfe975a14bc8292b0bd40f61ad5300d
     .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/basic.md: sha256:f96b02408f311d07c8df16c1867e25598c4bcc1794b52aaaa290a3b377727495
     .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/basicdsl.md: sha256:d077507172cbf9ed6916899ef2d17b5f9aebcc9d3b46d51725d30166949daa14
@@ -408,8 +408,8 @@ dependencies:
     .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/results-state.md: sha256:17fbf45258b3c928e300adfa07ec320ffbd591e3209236499c74bbb736a1acec
     .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/scenes-listdetail.md: sha256:2a19b4d03973c179eb4e4be8f95f9b728af34b55015619dde73dcd72af916e8c
     .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/scenes-twopane.md: sha256:d0cb99ae3054cf463a598fd348d3d9a07aa4b6805ab22121bdc11561a60b1f64
-    .claude/skills/navigation-3/references/android/guide/navigation/type-safe-destinations.md: sha256:ad5f13e3d5ee1bc849d2da5941d4f99a3e2a5748d52fcdfde96d1bc21bf47acb
-  content_hash: sha256:f317e723f507efbe197f752c8e3c93d3ab394988c7727ce9301a1e53e3ae1f38
+    .claude/skills/navigation-3/references/android/guide/navigation/type-safe-destinations.md: sha256:38177e9be4bf6394252308a3751b980f4bd5ff197aa0152784e6356cb78ed3ce
+  content_hash: sha256:eaaf4e96759a49bdf52ac4b9db6e6176299ab4c2a964fd655d77f4af4ed6dd5f
   carried_licenses:
   - path: LICENSE.txt
     source: LICENSE.txt
@@ -417,8 +417,8 @@ dependencies:
 - repo_url: android/skills
   name: r8-analyzer
   host: github.com
-  resolved_commit: 5815d27fda564aa9f07ebdcb5e57ed3e8d904e0d
-  resolved_ref: 5815d27fda564aa9f07ebdcb5e57ed3e8d904e0d
+  resolved_commit: 7f7b21730a605d112ca9f79b6e40105ce7b670ee
+  resolved_ref: 7f7b21730a605d112ca9f79b6e40105ce7b670ee
   version: unknown
   virtual_path: performance/r8-analyzer
   is_virtual: true
@@ -448,26 +448,26 @@ dependencies:
   - .claude/skills/r8-analyzer/scripts/keep_radius_pb2.py
   deployed_file_hashes:
     .agents/skills/r8-analyzer/LICENSE.txt: sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd
-    .agents/skills/r8-analyzer/SKILL.md: sha256:b6001b06ff0ebcbe87b98534a239c8c22b818b97681972db50d5b26466d2bf06
-    .agents/skills/r8-analyzer/references/CONFIGURATION.md: sha256:61669860168d5c1f9628f4eb49d68b28e06d60f301a550107d96c030a1389ab2
-    .agents/skills/r8-analyzer/references/FULL_BUILD_CONFIG_ANALYZER.md: sha256:e35ee7cebcf2c2bff5f17b5691ad9ac3a58bc2755ae5d7c3f326a9911d3e6f06
+    .agents/skills/r8-analyzer/SKILL.md: sha256:24396451e515e6e10fbb003fbc8af091c89f1cc2b5373c5964c07290568be94e
+    .agents/skills/r8-analyzer/references/CONFIGURATION.md: sha256:81571508a9b6c0278f6f04bfe5050cbd0722d618ab431b621de26d27a5c6ffa7
+    .agents/skills/r8-analyzer/references/FULL_BUILD_CONFIG_ANALYZER.md: sha256:b5b2c50f8b750081d26d96a69c815f09e86ec1d54838389b58e46119e28bc5bd
     .agents/skills/r8-analyzer/references/INSPECT-RULES.md: sha256:35c2c579ab8693365ed9caba4b08e70228484d3d98e74efe143047e8df9996c4
     .agents/skills/r8-analyzer/references/REPORT_FORMAT.md: sha256:34f11005ccc09e7198fedcb2e56f270127c5e8ac6e95c5fce6e4d9b52a55c323
-    .agents/skills/r8-analyzer/references/android/topic/performance/app-optimization/enable-app-optimization.md: sha256:560048d6c973301d60c4ee058147f16043c50e5490f6e464c45754a38a7a92bb
+    .agents/skills/r8-analyzer/references/android/topic/performance/app-optimization/enable-app-optimization.md: sha256:9b6472632a6bd6462f5fb110f9c09420aae9693a58ac6e197be501f0140e67d6
     .agents/skills/r8-analyzer/scripts/analyze.py: sha256:59b55ac94cc1509e244792edeef26111b048d130eb74b6eb4f14ad5f1f30473b
     .agents/skills/r8-analyzer/scripts/convert_pb_to_json.py: sha256:06397052c96d80cc0ffd7077faf197555c2e9c9363a7fff59ae84f28169998e2
     .agents/skills/r8-analyzer/scripts/keep_radius_pb2.py: sha256:37f0f038d7870c71b8d3cdd5b9b9361d79bde265e2754e3ffd511f53107a2e1a
     .claude/skills/r8-analyzer/LICENSE.txt: sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd
-    .claude/skills/r8-analyzer/SKILL.md: sha256:b6001b06ff0ebcbe87b98534a239c8c22b818b97681972db50d5b26466d2bf06
-    .claude/skills/r8-analyzer/references/CONFIGURATION.md: sha256:61669860168d5c1f9628f4eb49d68b28e06d60f301a550107d96c030a1389ab2
-    .claude/skills/r8-analyzer/references/FULL_BUILD_CONFIG_ANALYZER.md: sha256:e35ee7cebcf2c2bff5f17b5691ad9ac3a58bc2755ae5d7c3f326a9911d3e6f06
+    .claude/skills/r8-analyzer/SKILL.md: sha256:24396451e515e6e10fbb003fbc8af091c89f1cc2b5373c5964c07290568be94e
+    .claude/skills/r8-analyzer/references/CONFIGURATION.md: sha256:81571508a9b6c0278f6f04bfe5050cbd0722d618ab431b621de26d27a5c6ffa7
+    .claude/skills/r8-analyzer/references/FULL_BUILD_CONFIG_ANALYZER.md: sha256:b5b2c50f8b750081d26d96a69c815f09e86ec1d54838389b58e46119e28bc5bd
     .claude/skills/r8-analyzer/references/INSPECT-RULES.md: sha256:35c2c579ab8693365ed9caba4b08e70228484d3d98e74efe143047e8df9996c4
     .claude/skills/r8-analyzer/references/REPORT_FORMAT.md: sha256:34f11005ccc09e7198fedcb2e56f270127c5e8ac6e95c5fce6e4d9b52a55c323
-    .claude/skills/r8-analyzer/references/android/topic/performance/app-optimization/enable-app-optimization.md: sha256:560048d6c973301d60c4ee058147f16043c50e5490f6e464c45754a38a7a92bb
+    .claude/skills/r8-analyzer/references/android/topic/performance/app-optimization/enable-app-optimization.md: sha256:9b6472632a6bd6462f5fb110f9c09420aae9693a58ac6e197be501f0140e67d6
     .claude/skills/r8-analyzer/scripts/analyze.py: sha256:59b55ac94cc1509e244792edeef26111b048d130eb74b6eb4f14ad5f1f30473b
     .claude/skills/r8-analyzer/scripts/convert_pb_to_json.py: sha256:06397052c96d80cc0ffd7077faf197555c2e9c9363a7fff59ae84f28169998e2
     .claude/skills/r8-analyzer/scripts/keep_radius_pb2.py: sha256:37f0f038d7870c71b8d3cdd5b9b9361d79bde265e2754e3ffd511f53107a2e1a
-  content_hash: sha256:9faa08d99d49a9a859048b8d442fda8d013f723087440dc0fecfb22bd1335198
+  content_hash: sha256:7a842a21949cf2cba44fd5942e7fb8569e2fef84f1ba037ba80130f09a205ca2
   carried_licenses:
   - path: LICENSE.txt
     source: LICENSE.txt
@@ -475,8 +475,8 @@ dependencies:
 - repo_url: android/skills
   name: edge-to-edge
   host: github.com
-  resolved_commit: 5815d27fda564aa9f07ebdcb5e57ed3e8d904e0d
-  resolved_ref: 5815d27fda564aa9f07ebdcb5e57ed3e8d904e0d
+  resolved_commit: 7f7b21730a605d112ca9f79b6e40105ce7b670ee
+  resolved_ref: 7f7b21730a605d112ca9f79b6e40105ce7b670ee
   version: unknown
   virtual_path: system/edge-to-edge
   is_virtual: true
@@ -918,8 +918,8 @@ dependencies:
 - repo_url: chrisbanes/skills
   name: compose-animations
   host: github.com
-  resolved_commit: 8df9735a751cfabe5ddae457f28b0a8ea3d4092b
-  resolved_ref: 8df9735a751cfabe5ddae457f28b0a8ea3d4092b
+  resolved_commit: ee9f2fe573125fc4f7fd8914f17a8008d166c2e4
+  resolved_ref: ee9f2fe573125fc4f7fd8914f17a8008d166c2e4
   version: unknown
   virtual_path: skills/compose-animations
   is_virtual: true
@@ -935,12 +935,12 @@ dependencies:
   - .claude/skills/compose-animations/references/animated-content.md
   deployed_file_hashes:
     .agents/skills/compose-animations/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .agents/skills/compose-animations/SKILL.md: sha256:eb94fc221017aad7c80b5414847379ac856b2f1c1363d1b67758701df2f5c217
+    .agents/skills/compose-animations/SKILL.md: sha256:0ee6602c8f8feff7aad0ed4fb54f8e0ce4ec039a51d87f2a6f4e75a53aa02729
     .agents/skills/compose-animations/references/animated-content.md: sha256:dcad71b0849571086196e5155ddf352b160c236a5470585fbe7b8121095f13cc
     .claude/skills/compose-animations/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .claude/skills/compose-animations/SKILL.md: sha256:eb94fc221017aad7c80b5414847379ac856b2f1c1363d1b67758701df2f5c217
+    .claude/skills/compose-animations/SKILL.md: sha256:0ee6602c8f8feff7aad0ed4fb54f8e0ce4ec039a51d87f2a6f4e75a53aa02729
     .claude/skills/compose-animations/references/animated-content.md: sha256:dcad71b0849571086196e5155ddf352b160c236a5470585fbe7b8121095f13cc
-  content_hash: sha256:bf213c28d3337c6526356712de463e8d423d1518c34e67170a277f0da2a6b7b2
+  content_hash: sha256:09e55a986bb2cc5d65be6eb3c4359611ac35af7341845e278ae9cb6938db2c19
   carried_licenses:
   - path: LICENSE
     source: LICENSE
@@ -948,8 +948,8 @@ dependencies:
 - repo_url: chrisbanes/skills
   name: kotlin-concurrency-and-flow
   host: github.com
-  resolved_commit: 8df9735a751cfabe5ddae457f28b0a8ea3d4092b
-  resolved_ref: 8df9735a751cfabe5ddae457f28b0a8ea3d4092b
+  resolved_commit: ee9f2fe573125fc4f7fd8914f17a8008d166c2e4
+  resolved_ref: ee9f2fe573125fc4f7fd8914f17a8008d166c2e4
   version: unknown
   virtual_path: skills/kotlin-concurrency-and-flow
   is_virtual: true
@@ -967,14 +967,14 @@ dependencies:
   - .claude/skills/kotlin-concurrency-and-flow/references/structured-concurrency.md
   deployed_file_hashes:
     .agents/skills/kotlin-concurrency-and-flow/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .agents/skills/kotlin-concurrency-and-flow/SKILL.md: sha256:56398cb404c19c5e7719bb833f2380dd44d7d6e478e8a1454ea677c2867e11b9
-    .agents/skills/kotlin-concurrency-and-flow/references/flow-state-events.md: sha256:dcbbe576d065061049504c94145cd3250e33b54e1ff49143fcd23d8329e43278
-    .agents/skills/kotlin-concurrency-and-flow/references/structured-concurrency.md: sha256:c6726b464150d21164986f1c08fdfc0f1a62ef907ea0416ca9fdbb1028156808
+    .agents/skills/kotlin-concurrency-and-flow/SKILL.md: sha256:72ff378683d9b17067124b9e914415cffa63bf0dffc0865bedb9b6bef9ec2bfd
+    .agents/skills/kotlin-concurrency-and-flow/references/flow-state-events.md: sha256:33aa327a9b9b25c2b9975f53c847367da05531cd42ba3b53753eae421ff7a469
+    .agents/skills/kotlin-concurrency-and-flow/references/structured-concurrency.md: sha256:622b3f00a17fe8b6761a49d2a0e6c2591a1899e0d3609ba8939b21488cd20b7c
     .claude/skills/kotlin-concurrency-and-flow/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .claude/skills/kotlin-concurrency-and-flow/SKILL.md: sha256:56398cb404c19c5e7719bb833f2380dd44d7d6e478e8a1454ea677c2867e11b9
-    .claude/skills/kotlin-concurrency-and-flow/references/flow-state-events.md: sha256:dcbbe576d065061049504c94145cd3250e33b54e1ff49143fcd23d8329e43278
-    .claude/skills/kotlin-concurrency-and-flow/references/structured-concurrency.md: sha256:c6726b464150d21164986f1c08fdfc0f1a62ef907ea0416ca9fdbb1028156808
-  content_hash: sha256:a2141226adcb4e89e49c84150d2f054ab9d326821c1dcb19b41a6345db219e48
+    .claude/skills/kotlin-concurrency-and-flow/SKILL.md: sha256:72ff378683d9b17067124b9e914415cffa63bf0dffc0865bedb9b6bef9ec2bfd
+    .claude/skills/kotlin-concurrency-and-flow/references/flow-state-events.md: sha256:33aa327a9b9b25c2b9975f53c847367da05531cd42ba3b53753eae421ff7a469
+    .claude/skills/kotlin-concurrency-and-flow/references/structured-concurrency.md: sha256:622b3f00a17fe8b6761a49d2a0e6c2591a1899e0d3609ba8939b21488cd20b7c
+  content_hash: sha256:2684d3348635216b9039d03cb9374b96d95d31578fdf523b9f5b1f63885c37b1
   carried_licenses:
   - path: LICENSE
     source: LICENSE
@@ -982,8 +982,8 @@ dependencies:
 - repo_url: chrisbanes/skills
   name: kotlin-control-flow
   host: github.com
-  resolved_commit: 8df9735a751cfabe5ddae457f28b0a8ea3d4092b
-  resolved_ref: 8df9735a751cfabe5ddae457f28b0a8ea3d4092b
+  resolved_commit: ee9f2fe573125fc4f7fd8914f17a8008d166c2e4
+  resolved_ref: ee9f2fe573125fc4f7fd8914f17a8008d166c2e4
   version: unknown
   virtual_path: skills/kotlin-control-flow
   is_virtual: true
@@ -997,10 +997,10 @@ dependencies:
   - .claude/skills/kotlin-control-flow/SKILL.md
   deployed_file_hashes:
     .agents/skills/kotlin-control-flow/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .agents/skills/kotlin-control-flow/SKILL.md: sha256:dd45004142078e8fd8b231a18906db452af06da5ead09446ef0b2ec703d5159b
+    .agents/skills/kotlin-control-flow/SKILL.md: sha256:38f5fdd2756e518a0843477ad9a319cc782c9465b426c1fe38bed8ddda7976d7
     .claude/skills/kotlin-control-flow/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .claude/skills/kotlin-control-flow/SKILL.md: sha256:dd45004142078e8fd8b231a18906db452af06da5ead09446ef0b2ec703d5159b
-  content_hash: sha256:56646497f61aff099fc792c218828d2c0489724ecefa3d51816084230ba9d08f
+    .claude/skills/kotlin-control-flow/SKILL.md: sha256:38f5fdd2756e518a0843477ad9a319cc782c9465b426c1fe38bed8ddda7976d7
+  content_hash: sha256:21cae169b68d1a6fc1fb17b0f5f7742d2769000720f05dc190168498ef5ac319
   carried_licenses:
   - path: LICENSE
     source: LICENSE
@@ -1134,7 +1134,7 @@ dependencies:
   name: kotlin-agent-skills
   host: github.com
   resolved_commit: 087f5689c1934135ed58718cdf524525e452b7e9
-  resolved_ref: main
+  resolved_ref: 087f5689c1934135ed58718cdf524525e452b7e9
   version: 1.1.0
   virtual_path: plugins/kotlin-agent-skills
   is_virtual: true
@@ -1444,7 +1444,7 @@ deployments:
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
-  content_hash: sha256:c1e674393d0ea57d04349f8ec85df5b7e043d4ea1cbbe5b0c5989ac3dac456a1
+  content_hash: sha256:227fc8711d21c27b4b299458ce93d46b68d38a39b67b65206c18b6f673364e59
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/container-behavior.md
@@ -1462,7 +1462,7 @@ deployments:
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
-  content_hash: sha256:3f9cd51f4de0096cc33d926a3b0870cf1230ea51ea10b2778a9c79abe382f143
+  content_hash: sha256:273f6aebbe5cf69762c8a785964ae6542f79979273689d747da5596ea8e26124
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/index.md
@@ -1471,7 +1471,7 @@ deployments:
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
-  content_hash: sha256:952ca4608d36dcb0db9a36aed865f9cdb5e85583480cd85e9e364327be460ecb
+  content_hash: sha256:358888f6f177d4442f308a0e34a094b9913aa8ff7aa0919055a4266dcc0389a0
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/item-behavior.md
@@ -1498,7 +1498,7 @@ deployments:
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
-  content_hash: sha256:332cc50dbb916ab4a2a7f5cf2ce91e73eeb5142204377192ef05ccd8e36c6731
+  content_hash: sha256:b7d8efa73a7068f0aa924d20282eadf56fca60d6444dd1d90f00d89ee5e80fb0
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/grid/index.md
@@ -1525,7 +1525,7 @@ deployments:
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
-  content_hash: sha256:1e79df59c053569d5376a618c414b793670fdf35e337d7c8aecce81bf09f90d7
+  content_hash: sha256:5509e475a54433dfe105b3c8ed7a3bc9e25b3fbd5082fc5eb27019ae3475be79
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/adaptive/references/android/guide/navigation/navigation-3/recipes/material-listdetail.md
@@ -1552,7 +1552,7 @@ deployments:
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
-  content_hash: sha256:4b4ada7a50201bcf9ab90b0d9f00cc2ceb16513d1de7f63c12d634318a2ec20d
+  content_hash: sha256:0761c0c972aa4e995b0ecf43b6d96bc2ff302529500705e6c4aff67fef52de5f
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/adaptive/references/custom_cursors.md
@@ -1615,7 +1615,7 @@ deployments:
   owners:
   - android/skills/devtools/android-cli
   active_owner: android/skills/devtools/android-cli
-  content_hash: sha256:2d35bb178b30581a9d4a31c30cf4895861a095863a9d8434a134fd10c2fca0b3
+  content_hash: sha256:d53f24079877c8fc69b7a6115a77a76c8c7f40716ba089fd738c10514bf11d4c
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/appfunctions
@@ -1642,7 +1642,7 @@ deployments:
   owners:
   - android/skills/device-ai/appfunctions
   active_owner: android/skills/device-ai/appfunctions
-  content_hash: sha256:161a64851884046163d5501db6b9932110ce81458098689262b79b3ed09f437d
+  content_hash: sha256:6fa1052875077ccba4ffec12bc86a79b30eda73e22a99e3aa65b8848c627fe34
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/appfunctions/references/adb-interaction-testing.md
@@ -1651,7 +1651,7 @@ deployments:
   owners:
   - android/skills/device-ai/appfunctions
   active_owner: android/skills/device-ai/appfunctions
-  content_hash: sha256:6fe6114a38d9edd48c1c5dca20b80157d2074f20edb67d0faaf75877e0d43ee9
+  content_hash: sha256:e777be85478ac6eae4c905829410bf7f55c50cb47016a9f89c9cd0277db10d79
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/appfunctions/references/context.md
@@ -1678,7 +1678,7 @@ deployments:
   owners:
   - android/skills/device-ai/appfunctions
   active_owner: android/skills/device-ai/appfunctions
-  content_hash: sha256:031ea2bde57ae6a967f77cffa2f1191287a743f95483cc69577df960e867e4bc
+  content_hash: sha256:cac116ac050baaa6b51c2fb92dbd0c2710f29b255bb7f56e3bf65e3834ad7d14
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/appfunctions/references/kdoc-refinement-optimization.md
@@ -1687,7 +1687,7 @@ deployments:
   owners:
   - android/skills/device-ai/appfunctions
   active_owner: android/skills/device-ai/appfunctions
-  content_hash: sha256:926bc1a83e982d8ff71d4c616a63694fde09b497990d8d40b87f9730f63fa896
+  content_hash: sha256:caf012d7c91e3ee28fc1a857a4d225444f40615cf767efdcbc7d9ee8e9a90bd0
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/appfunctions/references/migrate-to-service-entry-point.md
@@ -1696,7 +1696,7 @@ deployments:
   owners:
   - android/skills/device-ai/appfunctions
   active_owner: android/skills/device-ai/appfunctions
-  content_hash: sha256:159599491e62df27c7bc750e467ef043b976e43fd70ea4cdece092e86bc4f93e
+  content_hash: sha256:3da86959034f110eb2447d2284ae884b23d1b026d45af0ded7d9dc312cb0478d
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/apple-appstore-reviewer
@@ -1750,7 +1750,7 @@ deployments:
   owners:
   - chrisbanes/skills/skills/compose-animations
   active_owner: chrisbanes/skills/skills/compose-animations
-  content_hash: sha256:eb94fc221017aad7c80b5414847379ac856b2f1c1363d1b67758701df2f5c217
+  content_hash: sha256:0ee6602c8f8feff7aad0ed4fb54f8e0ce4ec039a51d87f2a6f4e75a53aa02729
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/compose-animations/references/animated-content.md
@@ -2524,7 +2524,7 @@ deployments:
   owners:
   - android/skills/jetpack-compose/jetpack-compose-performance
   active_owner: android/skills/jetpack-compose/jetpack-compose-performance
-  content_hash: sha256:a1680a1ae079faa47fc706bf034b88d4c4c4903dfa4187e98e0af8b056e1848b
+  content_hash: sha256:65d71d1b946670fb80af4c6b9d302a469eaa344b9543ada39d007164e8cbf0d0
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/jetpack-compose-performance/references/android/develop/ui/compose/custom-modifiers.md
@@ -2551,7 +2551,7 @@ deployments:
   owners:
   - android/skills/jetpack-compose/jetpack-compose-performance
   active_owner: android/skills/jetpack-compose/jetpack-compose-performance
-  content_hash: sha256:3a69e68553d6d628e8787b3e499766798e73d86779a149c800fff7bb4340cce4
+  content_hash: sha256:2b9a119e62a7ca476cc0321db268141ce543510e76a44d71aaf81d6e71cc0b89
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/jetpack-compose-performance/references/animation.md
@@ -2605,7 +2605,7 @@ deployments:
   owners:
   - android/skills/jetpack-compose/jetpack-compose-performance
   active_owner: android/skills/jetpack-compose/jetpack-compose-performance
-  content_hash: sha256:46aff96f166d19d1b2f5510c35679a0efac4fe9f578b4a1e186f5017a696ba37
+  content_hash: sha256:6f6fc25867fcec92ddfc635f78e79c42e3a205df718f32159042e57c68edc2e5
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/kotlin-backend-jpa-entity-mapping
@@ -2659,7 +2659,7 @@ deployments:
   owners:
   - chrisbanes/skills/skills/kotlin-concurrency-and-flow
   active_owner: chrisbanes/skills/skills/kotlin-concurrency-and-flow
-  content_hash: sha256:56398cb404c19c5e7719bb833f2380dd44d7d6e478e8a1454ea677c2867e11b9
+  content_hash: sha256:72ff378683d9b17067124b9e914415cffa63bf0dffc0865bedb9b6bef9ec2bfd
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/kotlin-concurrency-and-flow/references/flow-state-events.md
@@ -2668,7 +2668,7 @@ deployments:
   owners:
   - chrisbanes/skills/skills/kotlin-concurrency-and-flow
   active_owner: chrisbanes/skills/skills/kotlin-concurrency-and-flow
-  content_hash: sha256:dcbbe576d065061049504c94145cd3250e33b54e1ff49143fcd23d8329e43278
+  content_hash: sha256:33aa327a9b9b25c2b9975f53c847367da05531cd42ba3b53753eae421ff7a469
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/kotlin-concurrency-and-flow/references/structured-concurrency.md
@@ -2677,7 +2677,7 @@ deployments:
   owners:
   - chrisbanes/skills/skills/kotlin-concurrency-and-flow
   active_owner: chrisbanes/skills/skills/kotlin-concurrency-and-flow
-  content_hash: sha256:c6726b464150d21164986f1c08fdfc0f1a62ef907ea0416ca9fdbb1028156808
+  content_hash: sha256:622b3f00a17fe8b6761a49d2a0e6c2591a1899e0d3609ba8939b21488cd20b7c
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/kotlin-control-flow
@@ -2704,7 +2704,7 @@ deployments:
   owners:
   - chrisbanes/skills/skills/kotlin-control-flow
   active_owner: chrisbanes/skills/skills/kotlin-control-flow
-  content_hash: sha256:dd45004142078e8fd8b231a18906db452af06da5ead09446ef0b2ec703d5159b
+  content_hash: sha256:38f5fdd2756e518a0843477ad9a319cc782c9465b426c1fe38bed8ddda7976d7
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/kotlin-tooling-agp9-migration
@@ -3343,7 +3343,7 @@ deployments:
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
-  content_hash: sha256:da661728611eb5b0e474128ee8aeb926ac916e5ceff3589310e3916da0df9cc3
+  content_hash: sha256:643d7834438dfa1c9980a4d08b1ffd2ee6bf0c31a409820ba43fb2b1abeb229e
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/index.md
@@ -3361,7 +3361,7 @@ deployments:
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
-  content_hash: sha256:9dc0676a5066ae09359e31fdb7e55fb98fd6ebb22e2ab9d7f111bc26aec46e50
+  content_hash: sha256:ca7f07885c94e83609b1dfd5faebdf5e442c21b8f5c3928dd88e8bb13a014c7c
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/animations.md
@@ -3586,7 +3586,7 @@ deployments:
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
-  content_hash: sha256:ad5f13e3d5ee1bc849d2da5941d4f99a3e2a5748d52fcdfde96d1bc21bf47acb
+  content_hash: sha256:38177e9be4bf6394252308a3751b980f4bd5ff197aa0152784e6356cb78ed3ce
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/r8-analyzer
@@ -3613,7 +3613,7 @@ deployments:
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
-  content_hash: sha256:b6001b06ff0ebcbe87b98534a239c8c22b818b97681972db50d5b26466d2bf06
+  content_hash: sha256:24396451e515e6e10fbb003fbc8af091c89f1cc2b5373c5964c07290568be94e
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/r8-analyzer/references/CONFIGURATION.md
@@ -3622,7 +3622,7 @@ deployments:
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
-  content_hash: sha256:61669860168d5c1f9628f4eb49d68b28e06d60f301a550107d96c030a1389ab2
+  content_hash: sha256:81571508a9b6c0278f6f04bfe5050cbd0722d618ab431b621de26d27a5c6ffa7
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/r8-analyzer/references/FULL_BUILD_CONFIG_ANALYZER.md
@@ -3631,7 +3631,7 @@ deployments:
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
-  content_hash: sha256:e35ee7cebcf2c2bff5f17b5691ad9ac3a58bc2755ae5d7c3f326a9911d3e6f06
+  content_hash: sha256:b5b2c50f8b750081d26d96a69c815f09e86ec1d54838389b58e46119e28bc5bd
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/r8-analyzer/references/INSPECT-RULES.md
@@ -3658,7 +3658,7 @@ deployments:
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
-  content_hash: sha256:560048d6c973301d60c4ee058147f16043c50e5490f6e464c45754a38a7a92bb
+  content_hash: sha256:9b6472632a6bd6462f5fb110f9c09420aae9693a58ac6e197be501f0140e67d6
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/r8-analyzer/scripts/analyze.py
@@ -3712,7 +3712,7 @@ deployments:
   owners:
   - android/skills/identity/restore-credentials
   active_owner: android/skills/identity/restore-credentials
-  content_hash: sha256:c594f1a914f55d7661005bd328bf3b0f7094a806ed88de22c70a84b402fc4828
+  content_hash: sha256:206c4b7941c19d4a4e1fd08bba68c57179c7dace9b70ff4c6afc2fba25b7e75c
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/restore-credentials/references/android/guide/topics/manifest/application-element.md
@@ -3721,7 +3721,7 @@ deployments:
   owners:
   - android/skills/identity/restore-credentials
   active_owner: android/skills/identity/restore-credentials
-  content_hash: sha256:4ae9445ff82dcbad38ba2a118d71d17ef844727639a93a281041e1117b2c7e59
+  content_hash: sha256:705edd0c9736d4ef5a4fad75bb01e17407e55e886fcb4177cca62e14b180c2d4
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/restore-credentials/references/android/identity/passkeys/create-passkeys.md
@@ -3730,7 +3730,7 @@ deployments:
   owners:
   - android/skills/identity/restore-credentials
   active_owner: android/skills/identity/restore-credentials
-  content_hash: sha256:c96a08a2ef4ed3312ae05547dd5a28492755cfaf1cc395bc5f50376f151757e1
+  content_hash: sha256:18036688e09565dae5b4d8ef84bcaac65881be5f83dc2f4134df4c06043ce213
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/restore-credentials/references/android/identity/passkeys/sign-in-with-passkeys.md
@@ -3739,7 +3739,7 @@ deployments:
   owners:
   - android/skills/identity/restore-credentials
   active_owner: android/skills/identity/restore-credentials
-  content_hash: sha256:04e21eaf82b230e200c1aea9e660566470484fd5a4d6383a2c0fb91f5451e608
+  content_hash: sha256:dae6184cfc096771b99fa39eb928e03671e983aa462770b52c18fe70dc986c7d
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/restore-credentials/references/android/identity/sign-in/test-restore-credentials.md
@@ -3757,7 +3757,7 @@ deployments:
   owners:
   - android/skills/identity/restore-credentials
   active_owner: android/skills/identity/restore-credentials
-  content_hash: sha256:6396046be55a7015816b11b58a3a4a8dc6408efa5f39c0c312b60aa581629e3d
+  content_hash: sha256:a34abe3168610390aa0a0efe9435684df85d265a25a67fc3668de5aa03f6c71a
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/security-review
@@ -4747,7 +4747,7 @@ deployments:
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
-  content_hash: sha256:c1e674393d0ea57d04349f8ec85df5b7e043d4ea1cbbe5b0c5989ac3dac456a1
+  content_hash: sha256:227fc8711d21c27b4b299458ce93d46b68d38a39b67b65206c18b6f673364e59
 - kind: project-relative
   target: claude
   value: .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/container-behavior.md
@@ -4765,7 +4765,7 @@ deployments:
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
-  content_hash: sha256:3f9cd51f4de0096cc33d926a3b0870cf1230ea51ea10b2778a9c79abe382f143
+  content_hash: sha256:273f6aebbe5cf69762c8a785964ae6542f79979273689d747da5596ea8e26124
 - kind: project-relative
   target: claude
   value: .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/index.md
@@ -4774,7 +4774,7 @@ deployments:
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
-  content_hash: sha256:952ca4608d36dcb0db9a36aed865f9cdb5e85583480cd85e9e364327be460ecb
+  content_hash: sha256:358888f6f177d4442f308a0e34a094b9913aa8ff7aa0919055a4266dcc0389a0
 - kind: project-relative
   target: claude
   value: .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/item-behavior.md
@@ -4801,7 +4801,7 @@ deployments:
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
-  content_hash: sha256:332cc50dbb916ab4a2a7f5cf2ce91e73eeb5142204377192ef05ccd8e36c6731
+  content_hash: sha256:b7d8efa73a7068f0aa924d20282eadf56fca60d6444dd1d90f00d89ee5e80fb0
 - kind: project-relative
   target: claude
   value: .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/grid/index.md
@@ -4828,7 +4828,7 @@ deployments:
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
-  content_hash: sha256:1e79df59c053569d5376a618c414b793670fdf35e337d7c8aecce81bf09f90d7
+  content_hash: sha256:5509e475a54433dfe105b3c8ed7a3bc9e25b3fbd5082fc5eb27019ae3475be79
 - kind: project-relative
   target: claude
   value: .claude/skills/adaptive/references/android/guide/navigation/navigation-3/recipes/material-listdetail.md
@@ -4855,7 +4855,7 @@ deployments:
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
-  content_hash: sha256:4b4ada7a50201bcf9ab90b0d9f00cc2ceb16513d1de7f63c12d634318a2ec20d
+  content_hash: sha256:0761c0c972aa4e995b0ecf43b6d96bc2ff302529500705e6c4aff67fef52de5f
 - kind: project-relative
   target: claude
   value: .claude/skills/adaptive/references/custom_cursors.md
@@ -4918,7 +4918,7 @@ deployments:
   owners:
   - android/skills/devtools/android-cli
   active_owner: android/skills/devtools/android-cli
-  content_hash: sha256:2d35bb178b30581a9d4a31c30cf4895861a095863a9d8434a134fd10c2fca0b3
+  content_hash: sha256:d53f24079877c8fc69b7a6115a77a76c8c7f40716ba089fd738c10514bf11d4c
 - kind: project-relative
   target: claude
   value: .claude/skills/appfunctions
@@ -4945,7 +4945,7 @@ deployments:
   owners:
   - android/skills/device-ai/appfunctions
   active_owner: android/skills/device-ai/appfunctions
-  content_hash: sha256:161a64851884046163d5501db6b9932110ce81458098689262b79b3ed09f437d
+  content_hash: sha256:6fa1052875077ccba4ffec12bc86a79b30eda73e22a99e3aa65b8848c627fe34
 - kind: project-relative
   target: claude
   value: .claude/skills/appfunctions/references/adb-interaction-testing.md
@@ -4954,7 +4954,7 @@ deployments:
   owners:
   - android/skills/device-ai/appfunctions
   active_owner: android/skills/device-ai/appfunctions
-  content_hash: sha256:6fe6114a38d9edd48c1c5dca20b80157d2074f20edb67d0faaf75877e0d43ee9
+  content_hash: sha256:e777be85478ac6eae4c905829410bf7f55c50cb47016a9f89c9cd0277db10d79
 - kind: project-relative
   target: claude
   value: .claude/skills/appfunctions/references/context.md
@@ -4981,7 +4981,7 @@ deployments:
   owners:
   - android/skills/device-ai/appfunctions
   active_owner: android/skills/device-ai/appfunctions
-  content_hash: sha256:031ea2bde57ae6a967f77cffa2f1191287a743f95483cc69577df960e867e4bc
+  content_hash: sha256:cac116ac050baaa6b51c2fb92dbd0c2710f29b255bb7f56e3bf65e3834ad7d14
 - kind: project-relative
   target: claude
   value: .claude/skills/appfunctions/references/kdoc-refinement-optimization.md
@@ -4990,7 +4990,7 @@ deployments:
   owners:
   - android/skills/device-ai/appfunctions
   active_owner: android/skills/device-ai/appfunctions
-  content_hash: sha256:926bc1a83e982d8ff71d4c616a63694fde09b497990d8d40b87f9730f63fa896
+  content_hash: sha256:caf012d7c91e3ee28fc1a857a4d225444f40615cf767efdcbc7d9ee8e9a90bd0
 - kind: project-relative
   target: claude
   value: .claude/skills/appfunctions/references/migrate-to-service-entry-point.md
@@ -4999,7 +4999,7 @@ deployments:
   owners:
   - android/skills/device-ai/appfunctions
   active_owner: android/skills/device-ai/appfunctions
-  content_hash: sha256:159599491e62df27c7bc750e467ef043b976e43fd70ea4cdece092e86bc4f93e
+  content_hash: sha256:3da86959034f110eb2447d2284ae884b23d1b026d45af0ded7d9dc312cb0478d
 - kind: project-relative
   target: claude
   value: .claude/skills/apple-appstore-reviewer
@@ -5053,7 +5053,7 @@ deployments:
   owners:
   - chrisbanes/skills/skills/compose-animations
   active_owner: chrisbanes/skills/skills/compose-animations
-  content_hash: sha256:eb94fc221017aad7c80b5414847379ac856b2f1c1363d1b67758701df2f5c217
+  content_hash: sha256:0ee6602c8f8feff7aad0ed4fb54f8e0ce4ec039a51d87f2a6f4e75a53aa02729
 - kind: project-relative
   target: claude
   value: .claude/skills/compose-animations/references/animated-content.md
@@ -5827,7 +5827,7 @@ deployments:
   owners:
   - android/skills/jetpack-compose/jetpack-compose-performance
   active_owner: android/skills/jetpack-compose/jetpack-compose-performance
-  content_hash: sha256:a1680a1ae079faa47fc706bf034b88d4c4c4903dfa4187e98e0af8b056e1848b
+  content_hash: sha256:65d71d1b946670fb80af4c6b9d302a469eaa344b9543ada39d007164e8cbf0d0
 - kind: project-relative
   target: claude
   value: .claude/skills/jetpack-compose-performance/references/android/develop/ui/compose/custom-modifiers.md
@@ -5854,7 +5854,7 @@ deployments:
   owners:
   - android/skills/jetpack-compose/jetpack-compose-performance
   active_owner: android/skills/jetpack-compose/jetpack-compose-performance
-  content_hash: sha256:3a69e68553d6d628e8787b3e499766798e73d86779a149c800fff7bb4340cce4
+  content_hash: sha256:2b9a119e62a7ca476cc0321db268141ce543510e76a44d71aaf81d6e71cc0b89
 - kind: project-relative
   target: claude
   value: .claude/skills/jetpack-compose-performance/references/animation.md
@@ -5908,7 +5908,7 @@ deployments:
   owners:
   - android/skills/jetpack-compose/jetpack-compose-performance
   active_owner: android/skills/jetpack-compose/jetpack-compose-performance
-  content_hash: sha256:46aff96f166d19d1b2f5510c35679a0efac4fe9f578b4a1e186f5017a696ba37
+  content_hash: sha256:6f6fc25867fcec92ddfc635f78e79c42e3a205df718f32159042e57c68edc2e5
 - kind: project-relative
   target: claude
   value: .claude/skills/kotlin-concurrency-and-flow
@@ -5935,7 +5935,7 @@ deployments:
   owners:
   - chrisbanes/skills/skills/kotlin-concurrency-and-flow
   active_owner: chrisbanes/skills/skills/kotlin-concurrency-and-flow
-  content_hash: sha256:56398cb404c19c5e7719bb833f2380dd44d7d6e478e8a1454ea677c2867e11b9
+  content_hash: sha256:72ff378683d9b17067124b9e914415cffa63bf0dffc0865bedb9b6bef9ec2bfd
 - kind: project-relative
   target: claude
   value: .claude/skills/kotlin-concurrency-and-flow/references/flow-state-events.md
@@ -5944,7 +5944,7 @@ deployments:
   owners:
   - chrisbanes/skills/skills/kotlin-concurrency-and-flow
   active_owner: chrisbanes/skills/skills/kotlin-concurrency-and-flow
-  content_hash: sha256:dcbbe576d065061049504c94145cd3250e33b54e1ff49143fcd23d8329e43278
+  content_hash: sha256:33aa327a9b9b25c2b9975f53c847367da05531cd42ba3b53753eae421ff7a469
 - kind: project-relative
   target: claude
   value: .claude/skills/kotlin-concurrency-and-flow/references/structured-concurrency.md
@@ -5953,7 +5953,7 @@ deployments:
   owners:
   - chrisbanes/skills/skills/kotlin-concurrency-and-flow
   active_owner: chrisbanes/skills/skills/kotlin-concurrency-and-flow
-  content_hash: sha256:c6726b464150d21164986f1c08fdfc0f1a62ef907ea0416ca9fdbb1028156808
+  content_hash: sha256:622b3f00a17fe8b6761a49d2a0e6c2591a1899e0d3609ba8939b21488cd20b7c
 - kind: project-relative
   target: claude
   value: .claude/skills/kotlin-control-flow
@@ -5980,7 +5980,7 @@ deployments:
   owners:
   - chrisbanes/skills/skills/kotlin-control-flow
   active_owner: chrisbanes/skills/skills/kotlin-control-flow
-  content_hash: sha256:dd45004142078e8fd8b231a18906db452af06da5ead09446ef0b2ec703d5159b
+  content_hash: sha256:38f5fdd2756e518a0843477ad9a319cc782c9465b426c1fe38bed8ddda7976d7
 - kind: project-relative
   target: claude
   value: .claude/skills/navigation-3
@@ -6007,7 +6007,7 @@ deployments:
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
-  content_hash: sha256:da661728611eb5b0e474128ee8aeb926ac916e5ceff3589310e3916da0df9cc3
+  content_hash: sha256:643d7834438dfa1c9980a4d08b1ffd2ee6bf0c31a409820ba43fb2b1abeb229e
 - kind: project-relative
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/index.md
@@ -6025,7 +6025,7 @@ deployments:
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
-  content_hash: sha256:9dc0676a5066ae09359e31fdb7e55fb98fd6ebb22e2ab9d7f111bc26aec46e50
+  content_hash: sha256:ca7f07885c94e83609b1dfd5faebdf5e442c21b8f5c3928dd88e8bb13a014c7c
 - kind: project-relative
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/animations.md
@@ -6250,7 +6250,7 @@ deployments:
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
-  content_hash: sha256:ad5f13e3d5ee1bc849d2da5941d4f99a3e2a5748d52fcdfde96d1bc21bf47acb
+  content_hash: sha256:38177e9be4bf6394252308a3751b980f4bd5ff197aa0152784e6356cb78ed3ce
 - kind: project-relative
   target: claude
   value: .claude/skills/r8-analyzer
@@ -6277,7 +6277,7 @@ deployments:
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
-  content_hash: sha256:b6001b06ff0ebcbe87b98534a239c8c22b818b97681972db50d5b26466d2bf06
+  content_hash: sha256:24396451e515e6e10fbb003fbc8af091c89f1cc2b5373c5964c07290568be94e
 - kind: project-relative
   target: claude
   value: .claude/skills/r8-analyzer/references/CONFIGURATION.md
@@ -6286,7 +6286,7 @@ deployments:
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
-  content_hash: sha256:61669860168d5c1f9628f4eb49d68b28e06d60f301a550107d96c030a1389ab2
+  content_hash: sha256:81571508a9b6c0278f6f04bfe5050cbd0722d618ab431b621de26d27a5c6ffa7
 - kind: project-relative
   target: claude
   value: .claude/skills/r8-analyzer/references/FULL_BUILD_CONFIG_ANALYZER.md
@@ -6295,7 +6295,7 @@ deployments:
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
-  content_hash: sha256:e35ee7cebcf2c2bff5f17b5691ad9ac3a58bc2755ae5d7c3f326a9911d3e6f06
+  content_hash: sha256:b5b2c50f8b750081d26d96a69c815f09e86ec1d54838389b58e46119e28bc5bd
 - kind: project-relative
   target: claude
   value: .claude/skills/r8-analyzer/references/INSPECT-RULES.md
@@ -6322,7 +6322,7 @@ deployments:
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
-  content_hash: sha256:560048d6c973301d60c4ee058147f16043c50e5490f6e464c45754a38a7a92bb
+  content_hash: sha256:9b6472632a6bd6462f5fb110f9c09420aae9693a58ac6e197be501f0140e67d6
 - kind: project-relative
   target: claude
   value: .claude/skills/r8-analyzer/scripts/analyze.py
@@ -6376,7 +6376,7 @@ deployments:
   owners:
   - android/skills/identity/restore-credentials
   active_owner: android/skills/identity/restore-credentials
-  content_hash: sha256:c594f1a914f55d7661005bd328bf3b0f7094a806ed88de22c70a84b402fc4828
+  content_hash: sha256:206c4b7941c19d4a4e1fd08bba68c57179c7dace9b70ff4c6afc2fba25b7e75c
 - kind: project-relative
   target: claude
   value: .claude/skills/restore-credentials/references/android/guide/topics/manifest/application-element.md
@@ -6385,7 +6385,7 @@ deployments:
   owners:
   - android/skills/identity/restore-credentials
   active_owner: android/skills/identity/restore-credentials
-  content_hash: sha256:4ae9445ff82dcbad38ba2a118d71d17ef844727639a93a281041e1117b2c7e59
+  content_hash: sha256:705edd0c9736d4ef5a4fad75bb01e17407e55e886fcb4177cca62e14b180c2d4
 - kind: project-relative
   target: claude
   value: .claude/skills/restore-credentials/references/android/identity/passkeys/create-passkeys.md
@@ -6394,7 +6394,7 @@ deployments:
   owners:
   - android/skills/identity/restore-credentials
   active_owner: android/skills/identity/restore-credentials
-  content_hash: sha256:c96a08a2ef4ed3312ae05547dd5a28492755cfaf1cc395bc5f50376f151757e1
+  content_hash: sha256:18036688e09565dae5b4d8ef84bcaac65881be5f83dc2f4134df4c06043ce213
 - kind: project-relative
   target: claude
   value: .claude/skills/restore-credentials/references/android/identity/passkeys/sign-in-with-passkeys.md
@@ -6403,7 +6403,7 @@ deployments:
   owners:
   - android/skills/identity/restore-credentials
   active_owner: android/skills/identity/restore-credentials
-  content_hash: sha256:04e21eaf82b230e200c1aea9e660566470484fd5a4d6383a2c0fb91f5451e608
+  content_hash: sha256:dae6184cfc096771b99fa39eb928e03671e983aa462770b52c18fe70dc986c7d
 - kind: project-relative
   target: claude
   value: .claude/skills/restore-credentials/references/android/identity/sign-in/test-restore-credentials.md
@@ -6421,7 +6421,7 @@ deployments:
   owners:
   - android/skills/identity/restore-credentials
   active_owner: android/skills/identity/restore-credentials
-  content_hash: sha256:6396046be55a7015816b11b58a3a4a8dc6408efa5f39c0c312b60aa581629e3d
+  content_hash: sha256:a34abe3168610390aa0a0efe9435684df85d265a25a67fc3668de5aa03f6c71a
 - kind: project-relative
   target: claude
   value: .claude/skills/security-review

@@ -1,7 +1,7 @@
 Follow this systematic procedure to migrate Android applications that use the
 AppFunctions API in version 1.0.0-alpha09 and lower to the compile-time
 `@AppFunctionServiceEntryPoint` architecture introduced in version
-`1.0.0-alpha10`. Then follow the Upgrade to 1.0.0-beta01 section. Apps that
+`1.0.0-alpha10`. Then follow the Upgrade to 1.0.0-rc01 section. Apps that
 already use `@AppFunctionServiceEntryPoint` only need that section.
 
 *** ** * ** ***
@@ -44,24 +44,28 @@ files like `build.gradle.kts` and version catalog like `libs.versions.toml`. In
 version `1.0.0-alpha10`, all core service capabilities are consolidated directly
 within the main `appfunctions` artifact.
 
-    // build.gradle.kts
-    dependencies {
-        implementation(libs.androidx.appfunctions)
-    -   implementation(libs.androidx.appfunctions.service)
-        ksp(libs.androidx.appfunctions.compiler)
-    }
+```kotlin
+// build.gradle.kts
+dependencies {
+    implementation(libs.androidx.appfunctions)
+-   implementation(libs.androidx.appfunctions.service)
+    ksp(libs.androidx.appfunctions.compiler)
+}
+```
 
-    # libs.versions.toml
-    [versions]
-    appfunctions = "1.0.0-beta01"
+```toml
+# libs.versions.toml
+[versions]
+appfunctions = "1.0.0-rc01"
 
-    [libraries]
-    androidx-appfunctions = { module = "androidx.appfunctions:appfunctions", version.ref = "appfunctions" }
-    -   androidx-appfunctions-service = { module = "androidx.appfunctions:appfunctions-service", version.ref = "appfunctions" }
-    androidx-appfunctions-compiler = { module = "androidx.appfunctions:appfunctions-compiler", version.ref = "appfunctions" }
+[libraries]
+androidx-appfunctions = { module = "androidx.appfunctions:appfunctions", version.ref = "appfunctions" }
+-   androidx-appfunctions-service = { module = "androidx.appfunctions:appfunctions-service", version.ref = "appfunctions" }
+androidx-appfunctions-compiler = { module = "androidx.appfunctions:appfunctions-compiler", version.ref = "appfunctions" }
+```
 
 > [!NOTE]
-> **Note:** If another dependency in your project uses snapshot builds like `1.0.0-SNAPSHOT` or custom snapshot repositories from `https://androidx.dev/snapshots/...`, preserve your custom snapshot repository configuration in `settings.gradle.kts`. Otherwise, standard Google Maven repositories resolve `1.0.0-beta01` directly.
+> **Note:** If another dependency in your project uses snapshot builds like `1.0.0-SNAPSHOT` or custom snapshot repositories from `https://androidx.dev/snapshots/...`, preserve your custom snapshot repository configuration in `settings.gradle.kts`. Otherwise, standard Google Maven repositories resolve `1.0.0-rc01` directly.
 
 *** ** * ** ***
 
@@ -88,6 +92,14 @@ repositories or use cases using standard `@Inject internal lateinit var`:
 abstract class BaseAppFunctionService : AppFunctionService() {
     @Inject internal lateinit var messageRepository: MessageRepository
 
+    /**
+     * Sends a text message to a contact or group.
+     *
+     * @param name The display name of the contact or group.
+     * @param endpointValue The unique ID of the contact or group.
+     * @param messageBody The text of the message.
+     * @return Whether the message was sent, and when.
+     */
     @AppFunctionDeclaration(isDescribedByKDoc = true)
     internal suspend fun send(
         name: String,
@@ -125,6 +137,14 @@ abstract class ServiceLocatorBaseAppFunctionService : AppFunctionService() {
     // Or with Koin / alternative DI locators:
     // private val messageRepository: MessageRepository by inject()
 
+    /**
+     * Sends a text message to a contact or group.
+     *
+     * @param name The display name of the contact or group.
+     * @param endpointValue The unique ID of the contact or group.
+     * @param messageBody The text of the message.
+     * @return Whether the message was sent, and when.
+     */
     @AppFunctionDeclaration(isDescribedByKDoc = true)
     internal suspend fun send(
         name: String,
@@ -150,8 +170,10 @@ method requires an Android `Context`, for example when constructing a
 `PendingIntent`, access `this` directly from your `AppFunctionService` wrapper
 because the wrapper inherently extends `android.content.Context`.
 
-    -   suspend fun makeCall(appFunctionContext: AppFunctionContext, contactName: String?): PendingIntent
-    +   suspend fun makeCall(contactName: String?): PendingIntent
+```diff
+-   suspend fun makeCall(appFunctionContext: AppFunctionContext, contactName: String?): PendingIntent
++   suspend fun makeCall(contactName: String?): PendingIntent
+```
 
 *** ** * ** ***
 
@@ -160,8 +182,10 @@ because the wrapper inherently extends `android.content.Context`.
 Update your `Application` class by removing
 `AppFunctionConfiguration.Provider` and its associated builder entry points:
 
-    -   abstract class BaseChatApplication : Application(), AppFunctionConfiguration.Provider { ... }
-    +   abstract class BaseChatApplication : Application()
+```diff
+-   abstract class BaseChatApplication : Application(), AppFunctionConfiguration.Provider { ... }
++   abstract class BaseChatApplication : Application()
+```
 
 *** ** * ** ***
 
@@ -212,7 +236,7 @@ the `android.app.appfunctions.v2` value to `appFunctionXmlFileName` plus
 
 *** ** * ** ***
 
-## Upgrade to 1.0.0-beta01
+## Upgrade to 1.0.0-rc01
 
 Apply these changes to every app that uses `@AppFunctionServiceEntryPoint`,
 including apps migrated with the preceding steps:
@@ -228,6 +252,7 @@ including apps migrated with the preceding steps:
    - `AppFunctionAppMetadata.description`: Read `instructions` instead (1.0.0-beta01).
    - `AppFunctionMetadata.isEnabled`: Call `AppFunctionManager.getAppFunctionStates` instead (1.0.0-alpha11).
    - `ObserveAppFunctionsEvent`: Use `AppFunctionsChangeEvent` instead (1.0.0-alpha13).
+7. **Removed compiler option** : Remove the `appfunctions:aggregateAppFunctions` KSP argument from your build files. Version 1.0.0-rc01 removed it.
 
 *** ** * ** ***
 
