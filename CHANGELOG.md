@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.12.0](https://github.com/AlonsoFloo/skills/compare/v2.11.3...v2.12.0) (2026-12-08)
+
+
+### Features
+
+* **deps:** Pin dependencies and update ([#77](https://github.com/AlonsoFloo/skills/issues/77)) ([d016cb5](https://github.com/AlonsoFloo/skills/commit/d016cb5f4186fe94ad303bf8e8bd3aed349e4ddc))
+
 ## [2.11.3](https://github.com/AlonsoFloo/skills/compare/v2.11.2...v2.11.3) (2026-12-08)
 
 
