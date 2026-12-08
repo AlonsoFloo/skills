@@ -1,5 +1,5 @@
 lockfile_version: '4'
-apm_version: 0.39.0
+apm_version: 0.39.4
 manifest_targets:
 - agent-skills
 - claude
@@ -1233,10 +1233,10 @@ dependencies:
     .agents/skills/kotlin-tooling-cocoapods-spm-migration/references/migration-report-template.md: sha256:ea0d1fa2f4db039ad04f919a964f634ccd1b890336852574399eeaa74e84e7f5
     .agents/skills/kotlin-tooling-cocoapods-spm-migration/references/troubleshooting.md: sha256:aee1e42d1f4dd6e8fafba6de59896e1d6b667ada352de6d0e8c0bdc2971108da
     .agents/skills/kotlin-tooling-gradle-to-kotlin-toolchain-plugin/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .agents/skills/kotlin-tooling-gradle-to-kotlin-toolchain-plugin/SKILL.md: sha256:1b1a3ceb19fd64fcd4e7d25f45d9b2be3305e703037329024ece427a44a02228
+    .agents/skills/kotlin-tooling-gradle-to-kotlin-toolchain-plugin/SKILL.md: sha256:dd76f4da8ea636a3cead5a77726df0d7543ce020b45802fc97db48bc253b11d0
     .agents/skills/kotlin-tooling-gradle-to-kotlin-toolchain-plugin/references/examples.md: sha256:e5e38dc31ea60cd2da058906d7f4ba32729c1db4dfb4f62f11e9286c9e1ed9b9
     .agents/skills/kotlin-tooling-gradle-to-kotlin-toolchain-project/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .agents/skills/kotlin-tooling-gradle-to-kotlin-toolchain-project/SKILL.md: sha256:568800b306d94aa038e6c5dba94629aa1a5cd0a45365a66648c1c1ac183a8ac7
+    .agents/skills/kotlin-tooling-gradle-to-kotlin-toolchain-project/SKILL.md: sha256:46e0412c3938d03da9311a50f3c29c30ce7f203ab14c2a76b1dd335219bf73b3
     .agents/skills/kotlin-tooling-gradle-to-kotlin-toolchain-project/references/examples.md: sha256:1509ed330079ce1276e1c9ef3dba006eaaecedca7afafa71e066201423363c5e
     .agents/skills/kotlin-tooling-immutable-collections-0-5-x-migration/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
     .agents/skills/kotlin-tooling-immutable-collections-0-5-x-migration/SKILL.md: sha256:7b161da34a28fc5a6855b6e1b6c1749fbc754eaa29b911ec0cc8bb532b0c9d26
@@ -1261,10 +1261,10 @@ dependencies:
     .agents/skills/kotlin-tooling-kotlin-toolchain-plugin-authoring/SKILL.md: sha256:ff5cf4de344a0643ecca5679f4462431faf8d98436fbe16a885807cb46e773ef
     .agents/skills/kotlin-tooling-kotlin-toolchain-plugin-authoring/references/examples.md: sha256:fbadc3b768150d8dbcc3cf7484d07853b516ae2d71cfff3e21574175de40635f
     .agents/skills/kotlin-tooling-kotlin-toolchain/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .agents/skills/kotlin-tooling-kotlin-toolchain/SKILL.md: sha256:f17861dc34a3f105546ce76fc7104228af4d960da892ab50cb0192022d814a57
+    .agents/skills/kotlin-tooling-kotlin-toolchain/SKILL.md: sha256:2cec94b6eb346999c7d4d74079131ce12d1ae944c20cf95b8119fac604dd3dfe
     .agents/skills/kotlin-tooling-kotlin-toolchain/evals/EVALUATION.md: sha256:28b476aa482974bddf537da334544cfe59d1de3779bbd2b8d140d057f9ac7107
     .agents/skills/kotlin-tooling-kotlin-toolchain/evals/evals.json: sha256:5028e04c72a6f477ad5da26a052203f7fd8a94ecfc94bcc1d6de30c55597b894
-    .agents/skills/kotlin-tooling-kotlin-toolchain/references/examples.md: sha256:bb3128a05d85e4f0fd4ba4cfdc43e5110f15bf8e2b612af5ebf0b385b40306fe
+    .agents/skills/kotlin-tooling-kotlin-toolchain/references/examples.md: sha256:378a08fb82223251d23c47fb03b4c5bcb54203e90c600f48b529529e732e6c51
     .agents/skills/kotlin-tooling-native-build-performance/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
     .agents/skills/kotlin-tooling-native-build-performance/SKILL.md: sha256:948fcecafa9fd0dcd447682e1fef7046b542be710ee27c2f25eade31c182455e
     .agents/skills/kotlin-tooling-native-build-performance/evals/EVALUATION.md: sha256:f7f4a9c7412e6e40e9b9fc66f4654fbc35c790c8a89a4ec77e1f3eeaf0219e7c
@@ -2911,7 +2911,7 @@ deployments:
   owners:
   - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
   active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:1b1a3ceb19fd64fcd4e7d25f45d9b2be3305e703037329024ece427a44a02228
+  content_hash: sha256:dd76f4da8ea636a3cead5a77726df0d7543ce020b45802fc97db48bc253b11d0
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/kotlin-tooling-gradle-to-kotlin-toolchain-plugin/references/examples.md
@@ -2947,7 +2947,7 @@ deployments:
   owners:
   - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
   active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:568800b306d94aa038e6c5dba94629aa1a5cd0a45365a66648c1c1ac183a8ac7
+  content_hash: sha256:46e0412c3938d03da9311a50f3c29c30ce7f203ab14c2a76b1dd335219bf73b3
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/kotlin-tooling-gradle-to-kotlin-toolchain-project/references/examples.md
@@ -3208,7 +3208,7 @@ deployments:
   owners:
   - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
   active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:f17861dc34a3f105546ce76fc7104228af4d960da892ab50cb0192022d814a57
+  content_hash: sha256:2cec94b6eb346999c7d4d74079131ce12d1ae944c20cf95b8119fac604dd3dfe
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/kotlin-tooling-kotlin-toolchain/evals/EVALUATION.md
@@ -3235,7 +3235,7 @@ deployments:
   owners:
   - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
   active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:bb3128a05d85e4f0fd4ba4cfdc43e5110f15bf8e2b612af5ebf0b385b40306fe
+  content_hash: sha256:378a08fb82223251d23c47fb03b4c5bcb54203e90c600f48b529529e732e6c51
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/kotlin-tooling-native-build-performance
