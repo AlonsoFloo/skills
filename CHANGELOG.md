@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.12.1](https://github.com/AlonsoFloo/skills/compare/v2.12.0...v2.12.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **apm:** AI. deploy Kotlin skills loose so claude.ai marketplace sync works ([#109](https://github.com/AlonsoFloo/skills/issues/109)) ([8193681](https://github.com/AlonsoFloo/skills/commit/819368178d747204d9b24da222346ba26f9c4857))
+* **ci:** AI. install APM dependencies before packing the release ([#107](https://github.com/AlonsoFloo/skills/issues/107)) ([63129a2](https://github.com/AlonsoFloo/skills/commit/63129a2a3ea723dfe66accdd21d8d19a21a770e3))
+
 ## [2.12.0](https://github.com/AlonsoFloo/skills/compare/v2.11.3...v2.12.0) (2026-12-08)
 
 
