@@ -57,6 +57,10 @@ jobs:
         run: apm audit --no-fail-fast --no-cache
 
       # ── Pack & release ────────────────────────────────
+      # apm pack (0.39+) renders dependencies from apm_modules, so install them first.
+      - name: Install dependencies from lock
+        run: apm install
+
       - name: Pack skill
         run: apm pack --archive --format plugin
 
