@@ -1,13 +1,4 @@
 {
-  "extraKnownMarketplaces": {
-    "apm-p-e64f7f65": {
-      "source": {
-        "source": "directory",
-        "path": "./.agents/plugins"
-      }
-    }
-  },
-  "enabledPlugins": {
-    "kotlin-agent-skills@apm-p-e64f7f65": true
-  }
+  "extraKnownMarketplaces": {},
+  "enabledPlugins": {}
 }
