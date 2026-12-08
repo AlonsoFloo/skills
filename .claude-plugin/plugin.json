@@ -7,7 +7,7 @@
   },
   "license": "MIT",
   "skills": [
-    "./.agents/skills"
+    "./.claude/skills"
   ],
   "agents": [
     "./.claude/agents/floo-devops.md",
