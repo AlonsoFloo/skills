@@ -1,4 +1,5 @@
 ---
+agent: floo-coder
 description: Verify pre-commit installation, run hooks across all files, and auto-fix
   issues using the floo-verify-precommitall skill
 ---

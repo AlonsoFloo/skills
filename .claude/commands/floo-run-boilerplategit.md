@@ -1,4 +1,5 @@
 ---
+agent: floo-devops
 allowed-tools:
 - Bash
 - Read

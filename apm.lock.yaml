@@ -1,5 +1,5 @@
 lockfile_version: '4'
-apm_version: 0.37.0
+apm_version: 0.39.4
 manifest_targets:
 - agent-skills
 - claude
@@ -1211,77 +1211,6 @@ dependencies:
   - .agents/skills/kotlin-tooling-native-build-performance/references/experimental.md
   - .agents/skills/kotlin-tooling-native-build-performance/references/exports-and-generated-code.md
   - .agents/skills/kotlin-tooling-native-build-performance/scripts/audit-native-build.sh
-  - .claude/skills/kotlin-backend-jpa-entity-mapping
-  - .claude/skills/kotlin-backend-jpa-entity-mapping/LICENSE
-  - .claude/skills/kotlin-backend-jpa-entity-mapping/SKILL.md
-  - .claude/skills/kotlin-tooling-agp9-migration
-  - .claude/skills/kotlin-tooling-agp9-migration/LICENSE
-  - .claude/skills/kotlin-tooling-agp9-migration/SKILL.md
-  - .claude/skills/kotlin-tooling-agp9-migration/assets/checklist.md
-  - .claude/skills/kotlin-tooling-agp9-migration/references/DSL-REFERENCE.md
-  - .claude/skills/kotlin-tooling-agp9-migration/references/KNOWN-ISSUES.md
-  - .claude/skills/kotlin-tooling-agp9-migration/references/MIGRATION-APP-SPLIT.md
-  - .claude/skills/kotlin-tooling-agp9-migration/references/MIGRATION-FULL-RESTRUCTURE.md
-  - .claude/skills/kotlin-tooling-agp9-migration/references/MIGRATION-LIBRARY.md
-  - .claude/skills/kotlin-tooling-agp9-migration/references/PLUGIN-COMPATIBILITY.md
-  - .claude/skills/kotlin-tooling-agp9-migration/references/VERSION-MATRIX.md
-  - .claude/skills/kotlin-tooling-agp9-migration/scripts/analyze-project.sh
-  - .claude/skills/kotlin-tooling-cocoapods-spm-migration
-  - .claude/skills/kotlin-tooling-cocoapods-spm-migration/LICENSE
-  - .claude/skills/kotlin-tooling-cocoapods-spm-migration/SKILL.md
-  - .claude/skills/kotlin-tooling-cocoapods-spm-migration/references/cocoapods-extras-patterns.md
-  - .claude/skills/kotlin-tooling-cocoapods-spm-migration/references/common-pods-mapping.md
-  - .claude/skills/kotlin-tooling-cocoapods-spm-migration/references/dsl-reference.md
-  - .claude/skills/kotlin-tooling-cocoapods-spm-migration/references/migration-report-template.md
-  - .claude/skills/kotlin-tooling-cocoapods-spm-migration/references/troubleshooting.md
-  - .claude/skills/kotlin-tooling-gradle-to-kotlin-toolchain-plugin
-  - .claude/skills/kotlin-tooling-gradle-to-kotlin-toolchain-plugin/LICENSE
-  - .claude/skills/kotlin-tooling-gradle-to-kotlin-toolchain-plugin/SKILL.md
-  - .claude/skills/kotlin-tooling-gradle-to-kotlin-toolchain-plugin/references/examples.md
-  - .claude/skills/kotlin-tooling-gradle-to-kotlin-toolchain-project
-  - .claude/skills/kotlin-tooling-gradle-to-kotlin-toolchain-project/LICENSE
-  - .claude/skills/kotlin-tooling-gradle-to-kotlin-toolchain-project/SKILL.md
-  - .claude/skills/kotlin-tooling-gradle-to-kotlin-toolchain-project/references/examples.md
-  - .claude/skills/kotlin-tooling-immutable-collections-0-5-x-migration
-  - .claude/skills/kotlin-tooling-immutable-collections-0-5-x-migration/LICENSE
-  - .claude/skills/kotlin-tooling-immutable-collections-0-5-x-migration/SKILL.md
-  - .claude/skills/kotlin-tooling-java-to-kotlin
-  - .claude/skills/kotlin-tooling-java-to-kotlin/LICENSE
-  - .claude/skills/kotlin-tooling-java-to-kotlin/SKILL.md
-  - .claude/skills/kotlin-tooling-java-to-kotlin/assets/checklist.md
-  - .claude/skills/kotlin-tooling-java-to-kotlin/references/CONVERSION-METHODOLOGY.md
-  - .claude/skills/kotlin-tooling-java-to-kotlin/references/KNOWN-ISSUES.md
-  - .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/DAGGER-HILT.md
-  - .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/GUICE.md
-  - .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/HIBERNATE.md
-  - .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/JACKSON.md
-  - .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/JUNIT.md
-  - .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/LOMBOK.md
-  - .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/MICRONAUT.md
-  - .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/MOCKITO.md
-  - .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/QUARKUS.md
-  - .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/RETROFIT.md
-  - .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/RXJAVA.md
-  - .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/SPRING.md
-  - .claude/skills/kotlin-tooling-kotlin-toolchain
-  - .claude/skills/kotlin-tooling-kotlin-toolchain-plugin-authoring
-  - .claude/skills/kotlin-tooling-kotlin-toolchain-plugin-authoring/LICENSE
-  - .claude/skills/kotlin-tooling-kotlin-toolchain-plugin-authoring/SKILL.md
-  - .claude/skills/kotlin-tooling-kotlin-toolchain-plugin-authoring/references/examples.md
-  - .claude/skills/kotlin-tooling-kotlin-toolchain/LICENSE
-  - .claude/skills/kotlin-tooling-kotlin-toolchain/SKILL.md
-  - .claude/skills/kotlin-tooling-kotlin-toolchain/evals/EVALUATION.md
-  - .claude/skills/kotlin-tooling-kotlin-toolchain/evals/evals.json
-  - .claude/skills/kotlin-tooling-kotlin-toolchain/references/examples.md
-  - .claude/skills/kotlin-tooling-native-build-performance
-  - .claude/skills/kotlin-tooling-native-build-performance/LICENSE
-  - .claude/skills/kotlin-tooling-native-build-performance/SKILL.md
-  - .claude/skills/kotlin-tooling-native-build-performance/evals/EVALUATION.md
-  - .claude/skills/kotlin-tooling-native-build-performance/references/artifacts-and-targets.md
-  - .claude/skills/kotlin-tooling-native-build-performance/references/caching-and-gradle.md
-  - .claude/skills/kotlin-tooling-native-build-performance/references/experimental.md
-  - .claude/skills/kotlin-tooling-native-build-performance/references/exports-and-generated-code.md
-  - .claude/skills/kotlin-tooling-native-build-performance/scripts/audit-native-build.sh
   deployed_file_hashes:
     .agents/skills/kotlin-backend-jpa-entity-mapping/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
     .agents/skills/kotlin-backend-jpa-entity-mapping/SKILL.md: sha256:5d9c864a55c5ad29f54a807820672a9b5e0360ee33006c63a396a31bef0d8f4e
@@ -1304,10 +1233,10 @@ dependencies:
     .agents/skills/kotlin-tooling-cocoapods-spm-migration/references/migration-report-template.md: sha256:ea0d1fa2f4db039ad04f919a964f634ccd1b890336852574399eeaa74e84e7f5
     .agents/skills/kotlin-tooling-cocoapods-spm-migration/references/troubleshooting.md: sha256:aee1e42d1f4dd6e8fafba6de59896e1d6b667ada352de6d0e8c0bdc2971108da
     .agents/skills/kotlin-tooling-gradle-to-kotlin-toolchain-plugin/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .agents/skills/kotlin-tooling-gradle-to-kotlin-toolchain-plugin/SKILL.md: sha256:1b1a3ceb19fd64fcd4e7d25f45d9b2be3305e703037329024ece427a44a02228
+    .agents/skills/kotlin-tooling-gradle-to-kotlin-toolchain-plugin/SKILL.md: sha256:dd76f4da8ea636a3cead5a77726df0d7543ce020b45802fc97db48bc253b11d0
     .agents/skills/kotlin-tooling-gradle-to-kotlin-toolchain-plugin/references/examples.md: sha256:e5e38dc31ea60cd2da058906d7f4ba32729c1db4dfb4f62f11e9286c9e1ed9b9
     .agents/skills/kotlin-tooling-gradle-to-kotlin-toolchain-project/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .agents/skills/kotlin-tooling-gradle-to-kotlin-toolchain-project/SKILL.md: sha256:568800b306d94aa038e6c5dba94629aa1a5cd0a45365a66648c1c1ac183a8ac7
+    .agents/skills/kotlin-tooling-gradle-to-kotlin-toolchain-project/SKILL.md: sha256:46e0412c3938d03da9311a50f3c29c30ce7f203ab14c2a76b1dd335219bf73b3
     .agents/skills/kotlin-tooling-gradle-to-kotlin-toolchain-project/references/examples.md: sha256:1509ed330079ce1276e1c9ef3dba006eaaecedca7afafa71e066201423363c5e
     .agents/skills/kotlin-tooling-immutable-collections-0-5-x-migration/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
     .agents/skills/kotlin-tooling-immutable-collections-0-5-x-migration/SKILL.md: sha256:7b161da34a28fc5a6855b6e1b6c1749fbc754eaa29b911ec0cc8bb532b0c9d26
@@ -1332,10 +1261,10 @@ dependencies:
     .agents/skills/kotlin-tooling-kotlin-toolchain-plugin-authoring/SKILL.md: sha256:ff5cf4de344a0643ecca5679f4462431faf8d98436fbe16a885807cb46e773ef
     .agents/skills/kotlin-tooling-kotlin-toolchain-plugin-authoring/references/examples.md: sha256:fbadc3b768150d8dbcc3cf7484d07853b516ae2d71cfff3e21574175de40635f
     .agents/skills/kotlin-tooling-kotlin-toolchain/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .agents/skills/kotlin-tooling-kotlin-toolchain/SKILL.md: sha256:f17861dc34a3f105546ce76fc7104228af4d960da892ab50cb0192022d814a57
+    .agents/skills/kotlin-tooling-kotlin-toolchain/SKILL.md: sha256:2cec94b6eb346999c7d4d74079131ce12d1ae944c20cf95b8119fac604dd3dfe
     .agents/skills/kotlin-tooling-kotlin-toolchain/evals/EVALUATION.md: sha256:28b476aa482974bddf537da334544cfe59d1de3779bbd2b8d140d057f9ac7107
     .agents/skills/kotlin-tooling-kotlin-toolchain/evals/evals.json: sha256:5028e04c72a6f477ad5da26a052203f7fd8a94ecfc94bcc1d6de30c55597b894
-    .agents/skills/kotlin-tooling-kotlin-toolchain/references/examples.md: sha256:bb3128a05d85e4f0fd4ba4cfdc43e5110f15bf8e2b612af5ebf0b385b40306fe
+    .agents/skills/kotlin-tooling-kotlin-toolchain/references/examples.md: sha256:378a08fb82223251d23c47fb03b4c5bcb54203e90c600f48b529529e732e6c51
     .agents/skills/kotlin-tooling-native-build-performance/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
     .agents/skills/kotlin-tooling-native-build-performance/SKILL.md: sha256:948fcecafa9fd0dcd447682e1fef7046b542be710ee27c2f25eade31c182455e
     .agents/skills/kotlin-tooling-native-build-performance/evals/EVALUATION.md: sha256:f7f4a9c7412e6e40e9b9fc66f4654fbc35c790c8a89a4ec77e1f3eeaf0219e7c
@@ -1344,67 +1273,6 @@ dependencies:
     .agents/skills/kotlin-tooling-native-build-performance/references/experimental.md: sha256:e0e83e36ebdd41f393082680ed06ff396077540544c5723cace80a2058a5eb1f
     .agents/skills/kotlin-tooling-native-build-performance/references/exports-and-generated-code.md: sha256:76d94b9a08e933f09eaae66e8a613f79726dbabc65f765e2130fabf93c0f87d3
     .agents/skills/kotlin-tooling-native-build-performance/scripts/audit-native-build.sh: sha256:94af58014fb24aaf1e7757ce804ea19e4023cc778da77ac0d725bd19aa0ba9e7
-    .claude/skills/kotlin-backend-jpa-entity-mapping/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .claude/skills/kotlin-backend-jpa-entity-mapping/SKILL.md: sha256:5d9c864a55c5ad29f54a807820672a9b5e0360ee33006c63a396a31bef0d8f4e
-    .claude/skills/kotlin-tooling-agp9-migration/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .claude/skills/kotlin-tooling-agp9-migration/SKILL.md: sha256:eec4224102bdea5779f7a181a4f3dc946efee5b7398b207c1467f1f84aeaa0a6
-    .claude/skills/kotlin-tooling-agp9-migration/assets/checklist.md: sha256:bccb1adb33a00368e09b94d4cce19b3f3b60da0dab6441664249c078d3dce31c
-    .claude/skills/kotlin-tooling-agp9-migration/references/DSL-REFERENCE.md: sha256:aeeb39d3c4ce1d901e9e4d2b5be3b815b9e43169bb488e0c6661cba0ef5220d4
-    .claude/skills/kotlin-tooling-agp9-migration/references/KNOWN-ISSUES.md: sha256:5b15e61f34e3821f40fb26d1a5a9cdce4c9cea1915b6be147df2d43ed883027f
-    .claude/skills/kotlin-tooling-agp9-migration/references/MIGRATION-APP-SPLIT.md: sha256:77b614b62dd495d4954414cfbafdbd1ee4c888ead08ee8c4df20db64ad23f2bb
-    .claude/skills/kotlin-tooling-agp9-migration/references/MIGRATION-FULL-RESTRUCTURE.md: sha256:3cb0f06dd7c213603b39b086fe33685fa00d56d14bfbd59c53569a5faa1e21ef
-    .claude/skills/kotlin-tooling-agp9-migration/references/MIGRATION-LIBRARY.md: sha256:381928ff702602d6384b3fc08402f74dc48f1b20a2085419202ce4191f8caaaf
-    .claude/skills/kotlin-tooling-agp9-migration/references/PLUGIN-COMPATIBILITY.md: sha256:ec47b996d9459c435fb2ca0588bb35189bc81370c533fee8f38cec93755e92a8
-    .claude/skills/kotlin-tooling-agp9-migration/references/VERSION-MATRIX.md: sha256:81537c09a682c476beec70fe7b0075799b7393857f2227164709b66a2446c256
-    .claude/skills/kotlin-tooling-agp9-migration/scripts/analyze-project.sh: sha256:6f3929ae06341793e373f24bf868f4aa026efc3a0b819e03473e28c84da57f5d
-    .claude/skills/kotlin-tooling-cocoapods-spm-migration/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .claude/skills/kotlin-tooling-cocoapods-spm-migration/SKILL.md: sha256:06d75416ed876c18d950493a5aefe6ef5dd5cb955ec0c1d6c1c45cac8ab839ca
-    .claude/skills/kotlin-tooling-cocoapods-spm-migration/references/cocoapods-extras-patterns.md: sha256:38e9886bc1a3706b4b9fdfd51f38940ce47708e8d524276df160ca8af530f629
-    .claude/skills/kotlin-tooling-cocoapods-spm-migration/references/common-pods-mapping.md: sha256:6f3cb5a2c2a0b096720ad4cb97a744e004e9598b3b4e26b5b8420633c14e5791
-    .claude/skills/kotlin-tooling-cocoapods-spm-migration/references/dsl-reference.md: sha256:67b05e2de0f117463f8d743e624a9241f6820bea0380292b5b026a58050b5145
-    .claude/skills/kotlin-tooling-cocoapods-spm-migration/references/migration-report-template.md: sha256:ea0d1fa2f4db039ad04f919a964f634ccd1b890336852574399eeaa74e84e7f5
-    .claude/skills/kotlin-tooling-cocoapods-spm-migration/references/troubleshooting.md: sha256:aee1e42d1f4dd6e8fafba6de59896e1d6b667ada352de6d0e8c0bdc2971108da
-    .claude/skills/kotlin-tooling-gradle-to-kotlin-toolchain-plugin/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .claude/skills/kotlin-tooling-gradle-to-kotlin-toolchain-plugin/SKILL.md: sha256:1b1a3ceb19fd64fcd4e7d25f45d9b2be3305e703037329024ece427a44a02228
-    .claude/skills/kotlin-tooling-gradle-to-kotlin-toolchain-plugin/references/examples.md: sha256:e5e38dc31ea60cd2da058906d7f4ba32729c1db4dfb4f62f11e9286c9e1ed9b9
-    .claude/skills/kotlin-tooling-gradle-to-kotlin-toolchain-project/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .claude/skills/kotlin-tooling-gradle-to-kotlin-toolchain-project/SKILL.md: sha256:568800b306d94aa038e6c5dba94629aa1a5cd0a45365a66648c1c1ac183a8ac7
-    .claude/skills/kotlin-tooling-gradle-to-kotlin-toolchain-project/references/examples.md: sha256:1509ed330079ce1276e1c9ef3dba006eaaecedca7afafa71e066201423363c5e
-    .claude/skills/kotlin-tooling-immutable-collections-0-5-x-migration/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .claude/skills/kotlin-tooling-immutable-collections-0-5-x-migration/SKILL.md: sha256:7b161da34a28fc5a6855b6e1b6c1749fbc754eaa29b911ec0cc8bb532b0c9d26
-    .claude/skills/kotlin-tooling-java-to-kotlin/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .claude/skills/kotlin-tooling-java-to-kotlin/SKILL.md: sha256:5b372715adac4df37e3261040ead2d0c937a5e06a55178fa5ff0fcc95adc1944
-    .claude/skills/kotlin-tooling-java-to-kotlin/assets/checklist.md: sha256:b2cafa681d87c3d6b9ce730954943ccc306e0c3c5d96f3f7eb0d6726d108bb40
-    .claude/skills/kotlin-tooling-java-to-kotlin/references/CONVERSION-METHODOLOGY.md: sha256:b83aaed4331d632065008872bb5db9898f4bb3c14a76b73e166b2509ab48f4ea
-    .claude/skills/kotlin-tooling-java-to-kotlin/references/KNOWN-ISSUES.md: sha256:581cce6cb0b8c353c2f573435c9b2ba36a0f3768aee755680c652dd4067e5e34
-    .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/DAGGER-HILT.md: sha256:ed52d352e63f7675677fa2ffb5f37ef97554a34b5176c34861031839031ac4b9
-    .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/GUICE.md: sha256:7ca1991006f3e009a18f4bf5276a02873c87c75201b34ba69eb0cc5c2cdcf0f5
-    .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/HIBERNATE.md: sha256:02cf14d4d56cba141682bd8bfd5154d2018822a3aca6f477d8fb48bb91e08277
-    .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/JACKSON.md: sha256:c407201a3629f1af4117e3b6b99a0cbebb7f7b62ef14fb9c3bb7e55250ea86ef
-    .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/JUNIT.md: sha256:58141f5f63afe96944366bcd2e4d462f6ba4d55e2cfe5e8fd29e77ff51604c78
-    .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/LOMBOK.md: sha256:b7f2e11b740261ebec3a9afcd2fa4a7a0c82f082433986c4ba1ba62c64b0bf25
-    .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/MICRONAUT.md: sha256:4d5f9ba64acc694cdade9d374e43548f083bacb40d2995ce424c4ff8c7836edd
-    .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/MOCKITO.md: sha256:221bdf1fae8def5ca083e84cf829b252baceea065eca10a42fa7279d6f8be23e
-    .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/QUARKUS.md: sha256:d0c708e5cf05598fa04760a1696bf2ad396f67933324ebaae51f475f4ec88d5a
-    .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/RETROFIT.md: sha256:b79fd49230bb9cf2b9a2b05ddb772de8ba4b5d80ddc00dc7b3a33550e2988f22
-    .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/RXJAVA.md: sha256:87cad42db77a79c9c2a8bc24d051f0526300fb0682de239e30bbd88748608b82
-    .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/SPRING.md: sha256:b07412f7dbcd9cb7d543370e69e6e9d0faf4f4bd74608a0586fa0be93c881ae8
-    .claude/skills/kotlin-tooling-kotlin-toolchain-plugin-authoring/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .claude/skills/kotlin-tooling-kotlin-toolchain-plugin-authoring/SKILL.md: sha256:ff5cf4de344a0643ecca5679f4462431faf8d98436fbe16a885807cb46e773ef
-    .claude/skills/kotlin-tooling-kotlin-toolchain-plugin-authoring/references/examples.md: sha256:fbadc3b768150d8dbcc3cf7484d07853b516ae2d71cfff3e21574175de40635f
-    .claude/skills/kotlin-tooling-kotlin-toolchain/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .claude/skills/kotlin-tooling-kotlin-toolchain/SKILL.md: sha256:f17861dc34a3f105546ce76fc7104228af4d960da892ab50cb0192022d814a57
-    .claude/skills/kotlin-tooling-kotlin-toolchain/evals/EVALUATION.md: sha256:28b476aa482974bddf537da334544cfe59d1de3779bbd2b8d140d057f9ac7107
-    .claude/skills/kotlin-tooling-kotlin-toolchain/evals/evals.json: sha256:5028e04c72a6f477ad5da26a052203f7fd8a94ecfc94bcc1d6de30c55597b894
-    .claude/skills/kotlin-tooling-kotlin-toolchain/references/examples.md: sha256:bb3128a05d85e4f0fd4ba4cfdc43e5110f15bf8e2b612af5ebf0b385b40306fe
-    .claude/skills/kotlin-tooling-native-build-performance/LICENSE: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-    .claude/skills/kotlin-tooling-native-build-performance/SKILL.md: sha256:948fcecafa9fd0dcd447682e1fef7046b542be710ee27c2f25eade31c182455e
-    .claude/skills/kotlin-tooling-native-build-performance/evals/EVALUATION.md: sha256:f7f4a9c7412e6e40e9b9fc66f4654fbc35c790c8a89a4ec77e1f3eeaf0219e7c
-    .claude/skills/kotlin-tooling-native-build-performance/references/artifacts-and-targets.md: sha256:5dceccd55aa6b517b1f2e48b76b585958244ee66818ecbb4cfa056c0f8cc66ff
-    .claude/skills/kotlin-tooling-native-build-performance/references/caching-and-gradle.md: sha256:2f7f316e62d3b79adc9b80348b0f25b1ded3d9871d3a528dd1db3af3ecd792cf
-    .claude/skills/kotlin-tooling-native-build-performance/references/experimental.md: sha256:e0e83e36ebdd41f393082680ed06ff396077540544c5723cace80a2058a5eb1f
-    .claude/skills/kotlin-tooling-native-build-performance/references/exports-and-generated-code.md: sha256:76d94b9a08e933f09eaae66e8a613f79726dbabc65f765e2130fabf93c0f87d3
-    .claude/skills/kotlin-tooling-native-build-performance/scripts/audit-native-build.sh: sha256:94af58014fb24aaf1e7757ce804ea19e4023cc778da77ac0d725bd19aa0ba9e7
   content_hash: sha256:156dd3626fb36a69d64542b307766ffb37c72265c673d3e572bd5dd1d7dd3c0e
   declared_license: Apache-2.0
   carried_licenses:
@@ -1471,6 +1339,16 @@ dependencies:
   - path: skills/kotlin-tooling-native-build-performance/LICENSE
     source: LICENSE
     hash: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+  native_plugin:
+    name: kotlin-agent-skills
+    root: .agents/plugins/kotlin-agent-skills
+    fingerprint: sha256:8e6c86f42defa69663378ece6276697567d4d23439ea9fa715907a0eea586f12
+    marketplace:
+      name: apm-p-e64f7f65
+      path: ./.agents/plugins
+  native_declared:
+  - claude
+  - copilot
 - repo_url: mattpocock/skills
   name: domain-modeling
   host: github.com
@@ -3033,7 +2911,7 @@ deployments:
   owners:
   - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
   active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:1b1a3ceb19fd64fcd4e7d25f45d9b2be3305e703037329024ece427a44a02228
+  content_hash: sha256:dd76f4da8ea636a3cead5a77726df0d7543ce020b45802fc97db48bc253b11d0
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/kotlin-tooling-gradle-to-kotlin-toolchain-plugin/references/examples.md
@@ -3069,7 +2947,7 @@ deployments:
   owners:
   - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
   active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:568800b306d94aa038e6c5dba94629aa1a5cd0a45365a66648c1c1ac183a8ac7
+  content_hash: sha256:46e0412c3938d03da9311a50f3c29c30ce7f203ab14c2a76b1dd335219bf73b3
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/kotlin-tooling-gradle-to-kotlin-toolchain-project/references/examples.md
@@ -3330,7 +3208,7 @@ deployments:
   owners:
   - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
   active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:f17861dc34a3f105546ce76fc7104228af4d960da892ab50cb0192022d814a57
+  content_hash: sha256:2cec94b6eb346999c7d4d74079131ce12d1ae944c20cf95b8119fac604dd3dfe
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/kotlin-tooling-kotlin-toolchain/evals/EVALUATION.md
@@ -3357,7 +3235,7 @@ deployments:
   owners:
   - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
   active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:bb3128a05d85e4f0fd4ba4cfdc43e5110f15bf8e2b612af5ebf0b385b40306fe
+  content_hash: sha256:378a08fb82223251d23c47fb03b4c5bcb54203e90c600f48b529529e732e6c51
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/kotlin-tooling-native-build-performance
@@ -4824,7 +4702,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:bdefaee9b6fc256b2abb5bcdeb99193afb4c8de2b3b0b0b0cef2ea0df1878085
+  content_hash: sha256:7500ab5ad500675a6309b3b645c9268ddc006e28d4f373658a613ab5f31c32bc
 - kind: project-relative
   target: claude
   value: .claude/commands/floo-run-pr-review.md
@@ -4833,7 +4711,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:62870a381b71b82d97922460c618e0dfbca9522196569aa5e88172ba21aba432
+  content_hash: sha256:ad85996e7219b7b3e90aef248f1e23818aab5a6ff33925fcfbc6432152dee964
 - kind: project-relative
   target: claude
   value: .claude/commands/floo-run-precommit-all.md
@@ -4842,7 +4720,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:a9685b0221e6639a6ec484bbf3a1b3d23176f5f0c0ead5441ed9b2169dea2352
+  content_hash: sha256:2eda3ab16be9e10f7ea79584c8ad8cd4c28fd04036f864210bae24cbb1c90843
 - kind: project-relative
   target: claude
   value: .claude/skills/adaptive
@@ -6033,33 +5911,6 @@ deployments:
   content_hash: sha256:46aff96f166d19d1b2f5510c35679a0efac4fe9f578b4a1e186f5017a696ba37
 - kind: project-relative
   target: claude
-  value: .claude/skills/kotlin-backend-jpa-entity-mapping
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: null
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-backend-jpa-entity-mapping/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-backend-jpa-entity-mapping/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:5d9c864a55c5ad29f54a807820672a9b5e0360ee33006c63a396a31bef0d8f4e
-- kind: project-relative
-  target: claude
   value: .claude/skills/kotlin-concurrency-and-flow
   runtime: null
   scope: project
@@ -6130,618 +5981,6 @@ deployments:
   - chrisbanes/skills/skills/kotlin-control-flow
   active_owner: chrisbanes/skills/skills/kotlin-control-flow
   content_hash: sha256:dd45004142078e8fd8b231a18906db452af06da5ead09446ef0b2ec703d5159b
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-agp9-migration
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: null
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-agp9-migration/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-agp9-migration/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:eec4224102bdea5779f7a181a4f3dc946efee5b7398b207c1467f1f84aeaa0a6
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-agp9-migration/assets/checklist.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:bccb1adb33a00368e09b94d4cce19b3f3b60da0dab6441664249c078d3dce31c
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-agp9-migration/references/DSL-REFERENCE.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:aeeb39d3c4ce1d901e9e4d2b5be3b815b9e43169bb488e0c6661cba0ef5220d4
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-agp9-migration/references/KNOWN-ISSUES.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:5b15e61f34e3821f40fb26d1a5a9cdce4c9cea1915b6be147df2d43ed883027f
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-agp9-migration/references/MIGRATION-APP-SPLIT.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:77b614b62dd495d4954414cfbafdbd1ee4c888ead08ee8c4df20db64ad23f2bb
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-agp9-migration/references/MIGRATION-FULL-RESTRUCTURE.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:3cb0f06dd7c213603b39b086fe33685fa00d56d14bfbd59c53569a5faa1e21ef
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-agp9-migration/references/MIGRATION-LIBRARY.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:381928ff702602d6384b3fc08402f74dc48f1b20a2085419202ce4191f8caaaf
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-agp9-migration/references/PLUGIN-COMPATIBILITY.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:ec47b996d9459c435fb2ca0588bb35189bc81370c533fee8f38cec93755e92a8
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-agp9-migration/references/VERSION-MATRIX.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:81537c09a682c476beec70fe7b0075799b7393857f2227164709b66a2446c256
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-agp9-migration/scripts/analyze-project.sh
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:6f3929ae06341793e373f24bf868f4aa026efc3a0b819e03473e28c84da57f5d
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-cocoapods-spm-migration
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: null
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-cocoapods-spm-migration/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-cocoapods-spm-migration/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:06d75416ed876c18d950493a5aefe6ef5dd5cb955ec0c1d6c1c45cac8ab839ca
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-cocoapods-spm-migration/references/cocoapods-extras-patterns.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:38e9886bc1a3706b4b9fdfd51f38940ce47708e8d524276df160ca8af530f629
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-cocoapods-spm-migration/references/common-pods-mapping.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:6f3cb5a2c2a0b096720ad4cb97a744e004e9598b3b4e26b5b8420633c14e5791
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-cocoapods-spm-migration/references/dsl-reference.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:67b05e2de0f117463f8d743e624a9241f6820bea0380292b5b026a58050b5145
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-cocoapods-spm-migration/references/migration-report-template.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:ea0d1fa2f4db039ad04f919a964f634ccd1b890336852574399eeaa74e84e7f5
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-cocoapods-spm-migration/references/troubleshooting.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:aee1e42d1f4dd6e8fafba6de59896e1d6b667ada352de6d0e8c0bdc2971108da
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-gradle-to-kotlin-toolchain-plugin
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: null
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-gradle-to-kotlin-toolchain-plugin/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-gradle-to-kotlin-toolchain-plugin/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:1b1a3ceb19fd64fcd4e7d25f45d9b2be3305e703037329024ece427a44a02228
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-gradle-to-kotlin-toolchain-plugin/references/examples.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:e5e38dc31ea60cd2da058906d7f4ba32729c1db4dfb4f62f11e9286c9e1ed9b9
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-gradle-to-kotlin-toolchain-project
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: null
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-gradle-to-kotlin-toolchain-project/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-gradle-to-kotlin-toolchain-project/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:568800b306d94aa038e6c5dba94629aa1a5cd0a45365a66648c1c1ac183a8ac7
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-gradle-to-kotlin-toolchain-project/references/examples.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:1509ed330079ce1276e1c9ef3dba006eaaecedca7afafa71e066201423363c5e
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-immutable-collections-0-5-x-migration
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: null
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-immutable-collections-0-5-x-migration/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-immutable-collections-0-5-x-migration/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:7b161da34a28fc5a6855b6e1b6c1749fbc754eaa29b911ec0cc8bb532b0c9d26
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-java-to-kotlin
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: null
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-java-to-kotlin/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-java-to-kotlin/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:5b372715adac4df37e3261040ead2d0c937a5e06a55178fa5ff0fcc95adc1944
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-java-to-kotlin/assets/checklist.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:b2cafa681d87c3d6b9ce730954943ccc306e0c3c5d96f3f7eb0d6726d108bb40
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-java-to-kotlin/references/CONVERSION-METHODOLOGY.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:b83aaed4331d632065008872bb5db9898f4bb3c14a76b73e166b2509ab48f4ea
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-java-to-kotlin/references/KNOWN-ISSUES.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:581cce6cb0b8c353c2f573435c9b2ba36a0f3768aee755680c652dd4067e5e34
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/DAGGER-HILT.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:ed52d352e63f7675677fa2ffb5f37ef97554a34b5176c34861031839031ac4b9
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/GUICE.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:7ca1991006f3e009a18f4bf5276a02873c87c75201b34ba69eb0cc5c2cdcf0f5
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/HIBERNATE.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:02cf14d4d56cba141682bd8bfd5154d2018822a3aca6f477d8fb48bb91e08277
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/JACKSON.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:c407201a3629f1af4117e3b6b99a0cbebb7f7b62ef14fb9c3bb7e55250ea86ef
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/JUNIT.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:58141f5f63afe96944366bcd2e4d462f6ba4d55e2cfe5e8fd29e77ff51604c78
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/LOMBOK.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:b7f2e11b740261ebec3a9afcd2fa4a7a0c82f082433986c4ba1ba62c64b0bf25
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/MICRONAUT.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:4d5f9ba64acc694cdade9d374e43548f083bacb40d2995ce424c4ff8c7836edd
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/MOCKITO.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:221bdf1fae8def5ca083e84cf829b252baceea065eca10a42fa7279d6f8be23e
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/QUARKUS.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:d0c708e5cf05598fa04760a1696bf2ad396f67933324ebaae51f475f4ec88d5a
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/RETROFIT.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:b79fd49230bb9cf2b9a2b05ddb772de8ba4b5d80ddc00dc7b3a33550e2988f22
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/RXJAVA.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:87cad42db77a79c9c2a8bc24d051f0526300fb0682de239e30bbd88748608b82
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-java-to-kotlin/references/frameworks/SPRING.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:b07412f7dbcd9cb7d543370e69e6e9d0faf4f4bd74608a0586fa0be93c881ae8
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-kotlin-toolchain
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: null
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-kotlin-toolchain-plugin-authoring
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: null
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-kotlin-toolchain-plugin-authoring/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-kotlin-toolchain-plugin-authoring/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:ff5cf4de344a0643ecca5679f4462431faf8d98436fbe16a885807cb46e773ef
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-kotlin-toolchain-plugin-authoring/references/examples.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:fbadc3b768150d8dbcc3cf7484d07853b516ae2d71cfff3e21574175de40635f
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-kotlin-toolchain/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-kotlin-toolchain/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:f17861dc34a3f105546ce76fc7104228af4d960da892ab50cb0192022d814a57
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-kotlin-toolchain/evals/EVALUATION.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:28b476aa482974bddf537da334544cfe59d1de3779bbd2b8d140d057f9ac7107
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-kotlin-toolchain/evals/evals.json
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:5028e04c72a6f477ad5da26a052203f7fd8a94ecfc94bcc1d6de30c55597b894
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-kotlin-toolchain/references/examples.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:bb3128a05d85e4f0fd4ba4cfdc43e5110f15bf8e2b612af5ebf0b385b40306fe
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-native-build-performance
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: null
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-native-build-performance/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-native-build-performance/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:948fcecafa9fd0dcd447682e1fef7046b542be710ee27c2f25eade31c182455e
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-native-build-performance/evals/EVALUATION.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:f7f4a9c7412e6e40e9b9fc66f4654fbc35c790c8a89a4ec77e1f3eeaf0219e7c
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-native-build-performance/references/artifacts-and-targets.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:5dceccd55aa6b517b1f2e48b76b585958244ee66818ecbb4cfa056c0f8cc66ff
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-native-build-performance/references/caching-and-gradle.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:2f7f316e62d3b79adc9b80348b0f25b1ded3d9871d3a528dd1db3af3ecd792cf
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-native-build-performance/references/experimental.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:e0e83e36ebdd41f393082680ed06ff396077540544c5723cace80a2058a5eb1f
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-native-build-performance/references/exports-and-generated-code.md
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:76d94b9a08e933f09eaae66e8a613f79726dbabc65f765e2130fabf93c0f87d3
-- kind: project-relative
-  target: claude
-  value: .claude/skills/kotlin-tooling-native-build-performance/scripts/audit-native-build.sh
-  runtime: null
-  scope: project
-  owners:
-  - kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  active_owner: kotlin/kotlin-agent-skills/plugins/kotlin-agent-skills
-  content_hash: sha256:94af58014fb24aaf1e7757ce804ea19e4023cc778da77ac0d725bd19aa0ba9e7
 - kind: project-relative
   target: claude
   value: .claude/skills/navigation-3
@@ -8206,8 +7445,6 @@ mcp_target_servers:
   - kotlinlang
   copilot:
   - kotlinlang
-mcp_config_provenance:
-  kotlinlang: kotlin-agent-skills
 local_deployed_files:
 - .agents/skills/floo-android-craftsmanship
 - .agents/skills/floo-android-craftsmanship/SKILL.md
@@ -8401,9 +7638,9 @@ local_deployed_file_hashes:
   .agents/skills/floo-verify-precommitall/SKILL.md: sha256:57ab5b22c6badd0aeeed6a95f09d497a184b0baba41c56970487597bfe35138a
   .claude/agents/floo-coder.md: sha256:1bc82720b4fa17370e4ed81b319f60cd31cbd456876f00925ff26ecdaa72d37a
   .claude/agents/floo-devops.md: sha256:1304d3f2965cd33a3dcdf71f048b210e9d5528b61c740734b81b8ff4545e0aa5
-  .claude/commands/floo-run-boilerplategit.md: sha256:bdefaee9b6fc256b2abb5bcdeb99193afb4c8de2b3b0b0b0cef2ea0df1878085
-  .claude/commands/floo-run-pr-review.md: sha256:62870a381b71b82d97922460c618e0dfbca9522196569aa5e88172ba21aba432
-  .claude/commands/floo-run-precommit-all.md: sha256:a9685b0221e6639a6ec484bbf3a1b3d23176f5f0c0ead5441ed9b2169dea2352
+  .claude/commands/floo-run-boilerplategit.md: sha256:7500ab5ad500675a6309b3b645c9268ddc006e28d4f373658a613ab5f31c32bc
+  .claude/commands/floo-run-pr-review.md: sha256:ad85996e7219b7b3e90aef248f1e23818aab5a6ff33925fcfbc6432152dee964
+  .claude/commands/floo-run-precommit-all.md: sha256:2eda3ab16be9e10f7ea79584c8ad8cd4c28fd04036f864210bae24cbb1c90843
   .claude/skills/floo-android-craftsmanship/SKILL.md: sha256:6f779300d6ab8b3b3cfef86cf962985f49f19e762c0bb1543f5ea3cec370096c
   .claude/skills/floo-android-craftsmanship/references/rule01.example.md: sha256:213f3646e5d89fbbcae12e088baabbdb1ba166114df6862b295370483a13fe82
   .claude/skills/floo-android-craftsmanship/references/rule02.example.md: sha256:e057e4cec6d9385991a6012ef995251ba2ad1c30cf8f054326ef13ff6af5bae4
