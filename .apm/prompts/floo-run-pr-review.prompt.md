@@ -1,7 +1,7 @@
 ---
 description: Review a pull request, branch or local diff with three passes (bugs, security, quality) and merge them into one Conventional Comments report
 argument-hint: "[PR number, PR URL or branch]"
-agent: floo-coder
+agent: Floo-Coder
 ---
 
 # Run PR Review

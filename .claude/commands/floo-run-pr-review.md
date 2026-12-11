@@ -1,5 +1,5 @@
 ---
-agent: floo-coder
+agent: Floo-Coder
 argument-hint: '[PR number, PR URL or branch]'
 description: Review a pull request, branch or local diff with three passes (bugs,
   security, quality) and merge them into one Conventional Comments report

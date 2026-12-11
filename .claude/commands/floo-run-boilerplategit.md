@@ -1,5 +1,5 @@
 ---
-agent: floo-devops
+agent: Floo-DevOps
 allowed-tools:
 - Bash
 - Read
@@ -9,4 +9,4 @@ allowed-tools:
 description: Run Git repository boilerplate setup and cross-checking audit workflow
 ---
 
-Execute the `floo-boilerplategit` workflow with the `floo-devops` agent by loading the `floo-boilerplategit` skill.
+Execute the `floo-boilerplategit` workflow with the `Floo-DevOps` agent by loading the `floo-boilerplategit` skill.
