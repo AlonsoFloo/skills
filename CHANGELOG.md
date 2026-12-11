@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.12.2](https://github.com/AlonsoFloo/skills/compare/v2.12.1...v2.12.2) (2026-12-11)
+
+
+### Bug Fixes
+
+* **prompts:** AI. use exact agent names Floo-Coder and Floo-DevOps ([#110](https://github.com/AlonsoFloo/skills/issues/110)) ([bf0b5a8](https://github.com/AlonsoFloo/skills/commit/bf0b5a8ce3e9351b3dfa71ccb4629b48c2e30475))
+
 ## [2.12.1](https://github.com/AlonsoFloo/skills/compare/v2.12.0...v2.12.1) (2026-12-08)
 
 
