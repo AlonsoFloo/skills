@@ -1,5 +1,5 @@
 lockfile_version: '4'
-apm_version: 0.40.0
+apm_version: 0.40.2
 manifest_targets:
 - agent-skills
 - claude
@@ -918,8 +918,8 @@ dependencies:
 - repo_url: chrisbanes/skills
   name: compose-animations
   host: github.com
-  resolved_commit: ee9f2fe573125fc4f7fd8914f17a8008d166c2e4
-  resolved_ref: ee9f2fe573125fc4f7fd8914f17a8008d166c2e4
+  resolved_commit: 179a4a5f89c7f67d1bf065d92e5773847d155cc8
+  resolved_ref: 179a4a5f89c7f67d1bf065d92e5773847d155cc8
   version: unknown
   virtual_path: skills/compose-animations
   is_virtual: true
@@ -948,8 +948,8 @@ dependencies:
 - repo_url: chrisbanes/skills
   name: kotlin-concurrency-and-flow
   host: github.com
-  resolved_commit: ee9f2fe573125fc4f7fd8914f17a8008d166c2e4
-  resolved_ref: ee9f2fe573125fc4f7fd8914f17a8008d166c2e4
+  resolved_commit: 179a4a5f89c7f67d1bf065d92e5773847d155cc8
+  resolved_ref: 179a4a5f89c7f67d1bf065d92e5773847d155cc8
   version: unknown
   virtual_path: skills/kotlin-concurrency-and-flow
   is_virtual: true
@@ -982,8 +982,8 @@ dependencies:
 - repo_url: chrisbanes/skills
   name: kotlin-control-flow
   host: github.com
-  resolved_commit: ee9f2fe573125fc4f7fd8914f17a8008d166c2e4
-  resolved_ref: ee9f2fe573125fc4f7fd8914f17a8008d166c2e4
+  resolved_commit: 179a4a5f89c7f67d1bf065d92e5773847d155cc8
+  resolved_ref: 179a4a5f89c7f67d1bf065d92e5773847d155cc8
   version: unknown
   virtual_path: skills/kotlin-control-flow
   is_virtual: true
