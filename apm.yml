@@ -48,9 +48,9 @@ dependencies:
     - AvdLee/SwiftUI-Agent-Skill/skills/swiftui-expert-skill#62bd760f005093d1e2e4de5db156e456a5f96400 # 5.3.0
 
     # Jetpack Compose animations and Kotlin control-flow best practices.
-    - chrisbanes/skills/skills/compose-animations#ee9f2fe573125fc4f7fd8914f17a8008d166c2e4 # 2026.11.27
-    - chrisbanes/skills/skills/kotlin-control-flow#ee9f2fe573125fc4f7fd8914f17a8008d166c2e4 # 2026.11.27
-    - chrisbanes/skills/skills/kotlin-concurrency-and-flow#ee9f2fe573125fc4f7fd8914f17a8008d166c2e4 # 2026.11.27
+    - chrisbanes/skills/skills/compose-animations#179a4a5f89c7f67d1bf065d92e5773847d155cc8 # 2026.12.4
+    - chrisbanes/skills/skills/kotlin-control-flow#179a4a5f89c7f67d1bf065d92e5773847d155cc8 # 2026.12.4
+    - chrisbanes/skills/skills/kotlin-concurrency-and-flow#179a4a5f89c7f67d1bf065d92e5773847d155cc8 # 2026.12.4
 
     # Security audit: Cloudflare's source-first vulnerability review workflow (no tags upstream).
     # Heavy (~5k lines): kept commented, import on demand.
