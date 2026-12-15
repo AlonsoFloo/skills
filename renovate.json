@@ -63,7 +63,7 @@
       },
       {
         "matchManagers": ["apm"],
-        "automerge": false,
+        "automerge": true,
         "groupName": "APM dependencies"
       }
     ]
