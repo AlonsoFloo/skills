@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.13.0](https://github.com/AlonsoFloo/skills/compare/v2.12.1...v2.13.0) (2026-12-16)
+
+
+### Features
+
+* **apm:** AI. add github-actions-hardening skill ([#113](https://github.com/AlonsoFloo/skills/issues/113)) ([58e5f24](https://github.com/AlonsoFloo/skills/commit/58e5f24c431d841d8b17bb8dd227928c8b669685))
+
+
+### Bug Fixes
+
+* **prompts:** AI. use exact agent names Floo-Coder and Floo-DevOps ([#110](https://github.com/AlonsoFloo/skills/issues/110)) ([bf0b5a8](https://github.com/AlonsoFloo/skills/commit/bf0b5a8ce3e9351b3dfa71ccb4629b48c2e30475))
+
 ## [2.12.1](https://github.com/AlonsoFloo/skills/compare/v2.12.0...v2.12.1) (2026-12-08)
 
 
