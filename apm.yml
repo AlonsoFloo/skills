@@ -32,14 +32,14 @@ dependencies:
 
     # Android development skills and best practices.
     # Repo format weird, have to load manually from the skills folder, since the root repo is not a skill.
-    - android/skills/system/edge-to-edge#7f7b21730a605d112ca9f79b6e40105ce7b670ee # v1.0.24
-    - android/skills/performance/r8-analyzer#7f7b21730a605d112ca9f79b6e40105ce7b670ee # v1.0.24
-    - android/skills/navigation/navigation-3#7f7b21730a605d112ca9f79b6e40105ce7b670ee # v1.0.24
-    - android/skills/jetpack-compose/adaptive#7f7b21730a605d112ca9f79b6e40105ce7b670ee # v1.0.24
-    - android/skills/device-ai/appfunctions#7f7b21730a605d112ca9f79b6e40105ce7b670ee # v1.0.24
-    - android/skills/identity/restore-credentials#7f7b21730a605d112ca9f79b6e40105ce7b670ee # v1.0.24
-    - android/skills/devtools/android-cli#7f7b21730a605d112ca9f79b6e40105ce7b670ee # v1.0.24
-    - android/skills/jetpack-compose/jetpack-compose-performance#7f7b21730a605d112ca9f79b6e40105ce7b670ee # v1.0.24
+    - android/skills/system/edge-to-edge#3b5552aefa4cdf0fe5996a002ff4dea7f0e14fe9 # v1.0.26
+    - android/skills/performance/r8-analyzer#3b5552aefa4cdf0fe5996a002ff4dea7f0e14fe9 # v1.0.26
+    - android/skills/navigation/navigation-3#3b5552aefa4cdf0fe5996a002ff4dea7f0e14fe9 # v1.0.26
+    - android/skills/jetpack-compose/adaptive#3b5552aefa4cdf0fe5996a002ff4dea7f0e14fe9 # v1.0.26
+    - android/skills/device-ai/appfunctions#3b5552aefa4cdf0fe5996a002ff4dea7f0e14fe9 # v1.0.26
+    - android/skills/identity/restore-credentials#3b5552aefa4cdf0fe5996a002ff4dea7f0e14fe9 # v1.0.26
+    - android/skills/devtools/android-cli#3b5552aefa4cdf0fe5996a002ff4dea7f0e14fe9 # v1.0.26
+    - android/skills/jetpack-compose/jetpack-compose-performance#3b5552aefa4cdf0fe5996a002ff4dea7f0e14fe9 # v1.0.26
 
     # Swift concurrency: async/await, actors, Sendable, structured concurrency, and modern Swift concurrency patterns.
     # Starting 2.2.0 it introduced Agent portable plugin that miss behave with APM 0.29.0
@@ -48,9 +48,9 @@ dependencies:
     - AvdLee/SwiftUI-Agent-Skill/skills/swiftui-expert-skill#62bd760f005093d1e2e4de5db156e456a5f96400 # 5.3.0
 
     # Jetpack Compose animations and Kotlin control-flow best practices.
-    - chrisbanes/skills/skills/compose-animations#179a4a5f89c7f67d1bf065d92e5773847d155cc8 # 2026.12.4
-    - chrisbanes/skills/skills/kotlin-control-flow#179a4a5f89c7f67d1bf065d92e5773847d155cc8 # 2026.12.4
-    - chrisbanes/skills/skills/kotlin-concurrency-and-flow#179a4a5f89c7f67d1bf065d92e5773847d155cc8 # 2026.12.4
+    - chrisbanes/skills/skills/compose-animations#f7adfbd64a06340fd5984c7d9e346c5ac7f2509e # 2026.12.10
+    - chrisbanes/skills/skills/kotlin-control-flow#f7adfbd64a06340fd5984c7d9e346c5ac7f2509e # 2026.12.10
+    - chrisbanes/skills/skills/kotlin-concurrency-and-flow#f7adfbd64a06340fd5984c7d9e346c5ac7f2509e # 2026.12.10
 
     # Security audit: Cloudflare's source-first vulnerability review workflow (no tags upstream).
     # Heavy (~5k lines): kept commented, import on demand.
@@ -70,7 +70,7 @@ dependencies:
 devDependencies:
   apm:
     # Skill development: guidance for creating, validating, and maintaining agent skills.
-    - anthropics/skills/skills/skill-creator#main
+    - anthropics/skills/skills/skill-creator#c82f95bc9d46711013adb11f692bcd915f559ce0 # main
 
 marketplace:
   owner:
