@@ -50,6 +50,11 @@
         "pinDigests": false
       },
       {
+        "description": "asdf .tool-versions entries are plain versions: there is nowhere to write a digest",
+        "matchManagers": ["asdf"],
+        "pinDigests": false
+      },
+      {
         "matchUpdateTypes": ["patch"],
         "matchManagers": ["npm", "pip_requirements", "dockerfile", "docker-compose"],
         "groupName": "patch dependencies (automerge)",
