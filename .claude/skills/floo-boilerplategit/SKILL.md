@@ -52,7 +52,7 @@ ______________________________________________________________________
 
 1. **README**: Overview, feature summary, quickstart, pre-commit instructions, and badges. See [references/readme.md](references/readme.md).
 1. **AGENTS**: Guidance, index, and constraints for AI coding agents. See [references/agents.md](references/agents.md).
-1. **Release Please (`release-please-config.json` & `.release-please-manifest.json`)**: Automated semantic releases and changelog generation. See [references/release-please.md](references/release-please.md).
+1. **Release Please (`release-please-config.json` & `.release-please-manifest.json`)**: Automated semantic releases and changelog generation. Skip it when Vercel deploys the repository: Vercel already publishes `main`. See [references/release-please.md](references/release-please.md).
 1. **Renovate**: Automated dependency update management. See [references/renovate.md](references/renovate.md).
 1. **Pre-commit**: Git pre-commit hooks for linting, secret scanning, formatting, and commit validation with commitlint. See [references/pre-commit.md](references/pre-commit.md).
 1. **GitHub Templates (`.github/ISSUE_TEMPLATE/` & `.github/PULL_REQUEST_TEMPLATE.md`)**: Standard issue and pull request templates. See [references/github-templates.md](references/github-templates.md).

@@ -1,5 +1,7 @@
 # Release Please Reference Template
 
+**Skip Release Please when Vercel deploys the repository.** Vercel publishes every push to `main`, so there is no release to manage: add no config, manifest, workflow or README version badge, and remove them if they exist.
+
 ## `release-please-config.json`
 
 Adapt the type of release with the current repo needs
