@@ -1,5 +1,19 @@
 # Changelog
 
+## [2.13.0](https://github.com/AlonsoFloo/skills/compare/v2.12.1...v2.13.0) (2026-12-22)
+
+
+### Features
+
+* **apm:** AI. add github-actions-hardening skill ([#113](https://github.com/AlonsoFloo/skills/issues/113)) ([58e5f24](https://github.com/AlonsoFloo/skills/commit/58e5f24c431d841d8b17bb8dd227928c8b669685))
+* **boilerplate:** AI. skip release-please on Vercel repositories ([#118](https://github.com/AlonsoFloo/skills/issues/118)) ([6773f2a](https://github.com/AlonsoFloo/skills/commit/6773f2ae22336a8a44c96439bab46bb8def7ca04))
+
+
+### Bug Fixes
+
+* **prompts:** AI. use exact agent names Floo-Coder and Floo-DevOps ([#110](https://github.com/AlonsoFloo/skills/issues/110)) ([bf0b5a8](https://github.com/AlonsoFloo/skills/commit/bf0b5a8ce3e9351b3dfa71ccb4629b48c2e30475))
+* **renovate:** AI. stop pinning asdf tool versions to digests in the boilerplate ([#117](https://github.com/AlonsoFloo/skills/issues/117)) ([43d5ec3](https://github.com/AlonsoFloo/skills/commit/43d5ec39bf6f8c39815b34e513a3f2067b6acc87))
+
 ## [2.12.1](https://github.com/AlonsoFloo/skills/compare/v2.12.0...v2.12.1) (2026-12-08)
 
 
