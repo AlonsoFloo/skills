@@ -32,25 +32,25 @@ dependencies:
 
     # Android development skills and best practices.
     # Repo format weird, have to load manually from the skills folder, since the root repo is not a skill.
-    - android/skills/system/edge-to-edge#3b5552aefa4cdf0fe5996a002ff4dea7f0e14fe9 # v1.0.26
-    - android/skills/performance/r8-analyzer#3b5552aefa4cdf0fe5996a002ff4dea7f0e14fe9 # v1.0.26
-    - android/skills/navigation/navigation-3#3b5552aefa4cdf0fe5996a002ff4dea7f0e14fe9 # v1.0.26
-    - android/skills/jetpack-compose/adaptive#3b5552aefa4cdf0fe5996a002ff4dea7f0e14fe9 # v1.0.26
-    - android/skills/device-ai/appfunctions#3b5552aefa4cdf0fe5996a002ff4dea7f0e14fe9 # v1.0.26
-    - android/skills/identity/restore-credentials#3b5552aefa4cdf0fe5996a002ff4dea7f0e14fe9 # v1.0.26
-    - android/skills/devtools/android-cli#3b5552aefa4cdf0fe5996a002ff4dea7f0e14fe9 # v1.0.26
-    - android/skills/jetpack-compose/jetpack-compose-performance#3b5552aefa4cdf0fe5996a002ff4dea7f0e14fe9 # v1.0.26
+    - android/skills/system/edge-to-edge#8e780adf75c24cefcd8d0f239c4b9cd0a4227724 # v1.0.28
+    - android/skills/performance/r8-analyzer#8e780adf75c24cefcd8d0f239c4b9cd0a4227724 # v1.0.28
+    - android/skills/navigation/navigation-3#8e780adf75c24cefcd8d0f239c4b9cd0a4227724 # v1.0.28
+    - android/skills/jetpack-compose/adaptive#8e780adf75c24cefcd8d0f239c4b9cd0a4227724 # v1.0.28
+    - android/skills/device-ai/appfunctions#8e780adf75c24cefcd8d0f239c4b9cd0a4227724 # v1.0.28
+    - android/skills/identity/restore-credentials#8e780adf75c24cefcd8d0f239c4b9cd0a4227724 # v1.0.28
+    - android/skills/devtools/android-cli#8e780adf75c24cefcd8d0f239c4b9cd0a4227724 # v1.0.28
+    - android/skills/jetpack-compose/jetpack-compose-performance#8e780adf75c24cefcd8d0f239c4b9cd0a4227724 # v1.0.28
 
     # Swift concurrency: async/await, actors, Sendable, structured concurrency, and modern Swift concurrency patterns.
     # Starting 2.2.0 it introduced Agent portable plugin that miss behave with APM 0.29.0
     # Since then, the skill folder is pinned
-    - AvdLee/Swift-Concurrency-Agent-Skill/skills/swift-concurrency#3b1580d8398e0b5408b3bf0bada0e941a1cfc642 #2.3.1
-    - AvdLee/SwiftUI-Agent-Skill/skills/swiftui-expert-skill#62bd760f005093d1e2e4de5db156e456a5f96400 # 5.3.0
+    - AvdLee/Swift-Concurrency-Agent-Skill/skills/swift-concurrency#73194a07a3f1ae43bcd0a2c985a9c49c0a8d371f # 2.4.0
+    - AvdLee/SwiftUI-Agent-Skill/skills/swiftui-expert-skill#5d05fea14f6a570b347ff20326a874ed8e4e5c0b # 5.3.1
 
     # Jetpack Compose animations and Kotlin control-flow best practices.
-    - chrisbanes/skills/skills/compose-animations#f7adfbd64a06340fd5984c7d9e346c5ac7f2509e # 2026.12.10
-    - chrisbanes/skills/skills/kotlin-control-flow#f7adfbd64a06340fd5984c7d9e346c5ac7f2509e # 2026.12.10
-    - chrisbanes/skills/skills/kotlin-concurrency-and-flow#f7adfbd64a06340fd5984c7d9e346c5ac7f2509e # 2026.12.10
+    - chrisbanes/skills/skills/compose-animations#8f03eaf5e4254a30ac3e7d3d3b6b5f0bd61c7e54 # 2026.12.17
+    - chrisbanes/skills/skills/kotlin-control-flow#8f03eaf5e4254a30ac3e7d3d3b6b5f0bd61c7e54 # 2026.12.17
+    - chrisbanes/skills/skills/kotlin-concurrency-and-flow#8f03eaf5e4254a30ac3e7d3d3b6b5f0bd61c7e54 # 2026.12.17
 
     # Security audit: Cloudflare's source-first vulnerability review workflow (no tags upstream).
     # Heavy (~5k lines): kept commented, import on demand.
