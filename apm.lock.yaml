@@ -2282,7 +2282,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:7716fbaecdce1635d9a5247bb4f39869aa7ec9f125f03e64402a3f9c42b627b7
+  content_hash: sha256:2ee1c630fc172b633bd22f7e71a7187584794461995cef4e9daf1567cab75788
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/floo-boilerplategit/references/readme.md
@@ -5819,7 +5819,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:7716fbaecdce1635d9a5247bb4f39869aa7ec9f125f03e64402a3f9c42b627b7
+  content_hash: sha256:2ee1c630fc172b633bd22f7e71a7187584794461995cef4e9daf1567cab75788
 - kind: project-relative
   target: claude
   value: .claude/skills/floo-boilerplategit/references/readme.md
@@ -8948,7 +8948,7 @@ local_deployed_file_hashes:
   .agents/skills/floo-boilerplategit/references/github-templates.md: sha256:4fea4421102ac9c3d793666db27522bb7ce2b5cb66da6269f583fd40a5d1d482
   .agents/skills/floo-boilerplategit/references/gitignore.md: sha256:1ad6f5e425874a8fddac2dd09435f601b83a9c9618ea392202411e42043e4aa2
   .agents/skills/floo-boilerplategit/references/license.md: sha256:0f32542d8a01518c8e75df2f11708a669e0f6bd51b2dd8ed6bb7ca3a5b7ba6d8
-  .agents/skills/floo-boilerplategit/references/pre-commit.md: sha256:7716fbaecdce1635d9a5247bb4f39869aa7ec9f125f03e64402a3f9c42b627b7
+  .agents/skills/floo-boilerplategit/references/pre-commit.md: sha256:2ee1c630fc172b633bd22f7e71a7187584794461995cef4e9daf1567cab75788
   .agents/skills/floo-boilerplategit/references/readme.md: sha256:574ea958878945d7d4fb790eec905de979cf08bc00016df3401773ae73c2c6f0
   .agents/skills/floo-boilerplategit/references/release-please.md: sha256:4da955ee3b89d4f57fc9043bd2bd87605315a3e93bca2e3e5964da931560666e
   .agents/skills/floo-boilerplategit/references/renovate.md: sha256:26ac40a8e19f510888bbc8ce66bc3d23a39cc8d3228b09f80cac99c0a420467d
@@ -9004,7 +9004,7 @@ local_deployed_file_hashes:
   .claude/skills/floo-boilerplategit/references/github-templates.md: sha256:4fea4421102ac9c3d793666db27522bb7ce2b5cb66da6269f583fd40a5d1d482
   .claude/skills/floo-boilerplategit/references/gitignore.md: sha256:1ad6f5e425874a8fddac2dd09435f601b83a9c9618ea392202411e42043e4aa2
   .claude/skills/floo-boilerplategit/references/license.md: sha256:0f32542d8a01518c8e75df2f11708a669e0f6bd51b2dd8ed6bb7ca3a5b7ba6d8
-  .claude/skills/floo-boilerplategit/references/pre-commit.md: sha256:7716fbaecdce1635d9a5247bb4f39869aa7ec9f125f03e64402a3f9c42b627b7
+  .claude/skills/floo-boilerplategit/references/pre-commit.md: sha256:2ee1c630fc172b633bd22f7e71a7187584794461995cef4e9daf1567cab75788
   .claude/skills/floo-boilerplategit/references/readme.md: sha256:574ea958878945d7d4fb790eec905de979cf08bc00016df3401773ae73c2c6f0
   .claude/skills/floo-boilerplategit/references/release-please.md: sha256:4da955ee3b89d4f57fc9043bd2bd87605315a3e93bca2e3e5964da931560666e
   .claude/skills/floo-boilerplategit/references/renovate.md: sha256:26ac40a8e19f510888bbc8ce66bc3d23a39cc8d3228b09f80cac99c0a420467d
