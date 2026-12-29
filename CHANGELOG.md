@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.13.1](https://github.com/AlonsoFloo/skills/compare/v2.13.0...v2.13.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* **boilerplategit:** AI. stop cancelled checks from blocking Renovate automerge ([#124](https://github.com/AlonsoFloo/skills/issues/124)) (@AlonsoFloo) ([5cd9175](https://github.com/AlonsoFloo/skills/commit/5cd91756418ed37fb0e489b244bcab2dcd684c0a))
+
 ## [2.13.0](https://github.com/AlonsoFloo/skills/compare/v2.12.1...v2.13.0) (2026-12-28)
 
 
