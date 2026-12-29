@@ -74,7 +74,8 @@ on:
     types: [opened, edited, synchronize]
 
 concurrency:
-  group: pr-precommit-checks-${{ github.workflow }}-${{ github.ref }}
+  # Renovate pushes and edits the PR at once: a cancelled run would block its automerge.
+  group: pr-precommit-checks-${{ github.workflow }}-${{ github.ref }}-${{ github.event.action }}
   cancel-in-progress: true
 
 permissions:
