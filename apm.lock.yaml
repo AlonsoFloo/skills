@@ -2534,7 +2534,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:c027981e242fd7f08bf8e270ad59137752f626c567cbfb06f5eb80f9c7e53aeb
+  content_hash: sha256:bc3f68025b53d06303ef1f0299b80cdfa8ac3e4b653c73c9c172f2f363b6ac4c
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/floo-software-craftsmanship/references/rule01.example.md
@@ -2654,6 +2654,24 @@ deployments:
   content_hash: sha256:c139b254a037c87ceddd3c0fe24a65953d07fd427b9bd584ebb1d861577db728
 - kind: project-relative
   target: agent-skills
+  value: .agents/skills/floo-software-craftsmanship/references/rule14.example.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:f007c24f1c3e55f95f1d69ee0c725579b2bd0792e123f05ae3a8ab226658bf86
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/floo-software-craftsmanship/references/rule15.example.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:5fb86d8087181463f607fab7c518db17af53d70a582af126743dabc53108c48f
+- kind: project-relative
+  target: agent-skills
   value: .agents/skills/floo-testing-craftsmanship
   runtime: null
   scope: project
@@ -2669,7 +2687,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:c7e529fe5f3b090a73cf7b77c65f210a5470098a5da02844d22b21b0861754a0
+  content_hash: sha256:8a13889aaedde1954ce06d170875648f1875dccc653c7fbe627851651dc9a910
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/floo-testing-craftsmanship/references/rule01.example.md
@@ -2697,6 +2715,15 @@ deployments:
   - .
   active_owner: .
   content_hash: sha256:6e813001d01ef5432f0f18b586fac43537b40d7043410edc2a0b647d26ebcda8
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/floo-testing-craftsmanship/references/rule04.example.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:91c36b56ea24eea21558d0264bf68dbfc69b0181ba6433523d0cc27f27d776a0
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/floo-verify-precommitall
@@ -6071,7 +6098,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:c027981e242fd7f08bf8e270ad59137752f626c567cbfb06f5eb80f9c7e53aeb
+  content_hash: sha256:bc3f68025b53d06303ef1f0299b80cdfa8ac3e4b653c73c9c172f2f363b6ac4c
 - kind: project-relative
   target: claude
   value: .claude/skills/floo-software-craftsmanship/references/rule01.example.md
@@ -6191,6 +6218,24 @@ deployments:
   content_hash: sha256:c139b254a037c87ceddd3c0fe24a65953d07fd427b9bd584ebb1d861577db728
 - kind: project-relative
   target: claude
+  value: .claude/skills/floo-software-craftsmanship/references/rule14.example.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:f007c24f1c3e55f95f1d69ee0c725579b2bd0792e123f05ae3a8ab226658bf86
+- kind: project-relative
+  target: claude
+  value: .claude/skills/floo-software-craftsmanship/references/rule15.example.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:5fb86d8087181463f607fab7c518db17af53d70a582af126743dabc53108c48f
+- kind: project-relative
+  target: claude
   value: .claude/skills/floo-testing-craftsmanship
   runtime: null
   scope: project
@@ -6206,7 +6251,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:c7e529fe5f3b090a73cf7b77c65f210a5470098a5da02844d22b21b0861754a0
+  content_hash: sha256:8a13889aaedde1954ce06d170875648f1875dccc653c7fbe627851651dc9a910
 - kind: project-relative
   target: claude
   value: .claude/skills/floo-testing-craftsmanship/references/rule01.example.md
@@ -6234,6 +6279,15 @@ deployments:
   - .
   active_owner: .
   content_hash: sha256:6e813001d01ef5432f0f18b586fac43537b40d7043410edc2a0b647d26ebcda8
+- kind: project-relative
+  target: claude
+  value: .claude/skills/floo-testing-craftsmanship/references/rule04.example.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:91c36b56ea24eea21558d0264bf68dbfc69b0181ba6433523d0cc27f27d776a0
 - kind: project-relative
   target: claude
   value: .claude/skills/floo-verify-precommitall
@@ -8853,11 +8907,14 @@ local_deployed_files:
 - .agents/skills/floo-software-craftsmanship/references/rule11.example.md
 - .agents/skills/floo-software-craftsmanship/references/rule12.example.md
 - .agents/skills/floo-software-craftsmanship/references/rule13.example.md
+- .agents/skills/floo-software-craftsmanship/references/rule14.example.md
+- .agents/skills/floo-software-craftsmanship/references/rule15.example.md
 - .agents/skills/floo-testing-craftsmanship
 - .agents/skills/floo-testing-craftsmanship/SKILL.md
 - .agents/skills/floo-testing-craftsmanship/references/rule01.example.md
 - .agents/skills/floo-testing-craftsmanship/references/rule02.example.md
 - .agents/skills/floo-testing-craftsmanship/references/rule03.example.md
+- .agents/skills/floo-testing-craftsmanship/references/rule04.example.md
 - .agents/skills/floo-verify-precommitall
 - .agents/skills/floo-verify-precommitall/SKILL.md
 - .claude/agents/floo-coder.md
@@ -8921,11 +8978,14 @@ local_deployed_files:
 - .claude/skills/floo-software-craftsmanship/references/rule11.example.md
 - .claude/skills/floo-software-craftsmanship/references/rule12.example.md
 - .claude/skills/floo-software-craftsmanship/references/rule13.example.md
+- .claude/skills/floo-software-craftsmanship/references/rule14.example.md
+- .claude/skills/floo-software-craftsmanship/references/rule15.example.md
 - .claude/skills/floo-testing-craftsmanship
 - .claude/skills/floo-testing-craftsmanship/SKILL.md
 - .claude/skills/floo-testing-craftsmanship/references/rule01.example.md
 - .claude/skills/floo-testing-craftsmanship/references/rule02.example.md
 - .claude/skills/floo-testing-craftsmanship/references/rule03.example.md
+- .claude/skills/floo-testing-craftsmanship/references/rule04.example.md
 - .claude/skills/floo-verify-precommitall
 - .claude/skills/floo-verify-precommitall/SKILL.md
 - .codex/agents/floo-coder.toml
@@ -8968,7 +9028,7 @@ local_deployed_file_hashes:
   .agents/skills/floo-ios-craftsmanship/references/rule01.example.md: sha256:ba9b18e34251b7a6e437023acde192648c1ee812c4225385377747d0121a496a
   .agents/skills/floo-ios-craftsmanship/references/rule02.example.md: sha256:c33f87b53b992bcbd5e797e16100c32527d8a016bd57c133afa796d17a009dc0
   .agents/skills/floo-ios-craftsmanship/references/rule03.example.md: sha256:f7e52879085b638b0dcb6a47e869e1922c0adc7418afe4fa0933ba568f818549
-  .agents/skills/floo-software-craftsmanship/SKILL.md: sha256:c027981e242fd7f08bf8e270ad59137752f626c567cbfb06f5eb80f9c7e53aeb
+  .agents/skills/floo-software-craftsmanship/SKILL.md: sha256:bc3f68025b53d06303ef1f0299b80cdfa8ac3e4b653c73c9c172f2f363b6ac4c
   .agents/skills/floo-software-craftsmanship/references/rule01.example.md: sha256:5b3a2a565a16c94c62da89d507a4dc02fff26f35180fe8f1adcfafbbecf5073a
   .agents/skills/floo-software-craftsmanship/references/rule02.example.md: sha256:50811f852797dd9f8db17f7e82d2143df5be80ab16ea3bee343ad89e27f1415f
   .agents/skills/floo-software-craftsmanship/references/rule03.example.md: sha256:832281d06b282b1c49e686ba1d3ae3bccf93315f7743c1b255480d73c5eeef69
@@ -8982,10 +9042,13 @@ local_deployed_file_hashes:
   .agents/skills/floo-software-craftsmanship/references/rule11.example.md: sha256:e8168353a83102b3493898363348fc05871812829365cc36b2c4ad94f6b47b1c
   .agents/skills/floo-software-craftsmanship/references/rule12.example.md: sha256:88961d0731e63cffda616956fbb1e733954f9c0de0396c198c9dfae5379eb217
   .agents/skills/floo-software-craftsmanship/references/rule13.example.md: sha256:c139b254a037c87ceddd3c0fe24a65953d07fd427b9bd584ebb1d861577db728
-  .agents/skills/floo-testing-craftsmanship/SKILL.md: sha256:c7e529fe5f3b090a73cf7b77c65f210a5470098a5da02844d22b21b0861754a0
+  .agents/skills/floo-software-craftsmanship/references/rule14.example.md: sha256:f007c24f1c3e55f95f1d69ee0c725579b2bd0792e123f05ae3a8ab226658bf86
+  .agents/skills/floo-software-craftsmanship/references/rule15.example.md: sha256:5fb86d8087181463f607fab7c518db17af53d70a582af126743dabc53108c48f
+  .agents/skills/floo-testing-craftsmanship/SKILL.md: sha256:8a13889aaedde1954ce06d170875648f1875dccc653c7fbe627851651dc9a910
   .agents/skills/floo-testing-craftsmanship/references/rule01.example.md: sha256:d09033de2adc4ff6a923e62a78aa0afb6164a2718231d190d331290443633556
   .agents/skills/floo-testing-craftsmanship/references/rule02.example.md: sha256:4a27f34fdfc1cb1a71cc5410f9707260e438abb79be1999f31ca74f057b9a108
   .agents/skills/floo-testing-craftsmanship/references/rule03.example.md: sha256:6e813001d01ef5432f0f18b586fac43537b40d7043410edc2a0b647d26ebcda8
+  .agents/skills/floo-testing-craftsmanship/references/rule04.example.md: sha256:91c36b56ea24eea21558d0264bf68dbfc69b0181ba6433523d0cc27f27d776a0
   .agents/skills/floo-verify-precommitall/SKILL.md: sha256:57ab5b22c6badd0aeeed6a95f09d497a184b0baba41c56970487597bfe35138a
   .claude/agents/floo-coder.md: sha256:1bc82720b4fa17370e4ed81b319f60cd31cbd456876f00925ff26ecdaa72d37a
   .claude/agents/floo-devops.md: sha256:1304d3f2965cd33a3dcdf71f048b210e9d5528b61c740734b81b8ff4545e0aa5
@@ -9024,7 +9087,7 @@ local_deployed_file_hashes:
   .claude/skills/floo-ios-craftsmanship/references/rule01.example.md: sha256:ba9b18e34251b7a6e437023acde192648c1ee812c4225385377747d0121a496a
   .claude/skills/floo-ios-craftsmanship/references/rule02.example.md: sha256:c33f87b53b992bcbd5e797e16100c32527d8a016bd57c133afa796d17a009dc0
   .claude/skills/floo-ios-craftsmanship/references/rule03.example.md: sha256:f7e52879085b638b0dcb6a47e869e1922c0adc7418afe4fa0933ba568f818549
-  .claude/skills/floo-software-craftsmanship/SKILL.md: sha256:c027981e242fd7f08bf8e270ad59137752f626c567cbfb06f5eb80f9c7e53aeb
+  .claude/skills/floo-software-craftsmanship/SKILL.md: sha256:bc3f68025b53d06303ef1f0299b80cdfa8ac3e4b653c73c9c172f2f363b6ac4c
   .claude/skills/floo-software-craftsmanship/references/rule01.example.md: sha256:5b3a2a565a16c94c62da89d507a4dc02fff26f35180fe8f1adcfafbbecf5073a
   .claude/skills/floo-software-craftsmanship/references/rule02.example.md: sha256:50811f852797dd9f8db17f7e82d2143df5be80ab16ea3bee343ad89e27f1415f
   .claude/skills/floo-software-craftsmanship/references/rule03.example.md: sha256:832281d06b282b1c49e686ba1d3ae3bccf93315f7743c1b255480d73c5eeef69
@@ -9038,10 +9101,13 @@ local_deployed_file_hashes:
   .claude/skills/floo-software-craftsmanship/references/rule11.example.md: sha256:e8168353a83102b3493898363348fc05871812829365cc36b2c4ad94f6b47b1c
   .claude/skills/floo-software-craftsmanship/references/rule12.example.md: sha256:88961d0731e63cffda616956fbb1e733954f9c0de0396c198c9dfae5379eb217
   .claude/skills/floo-software-craftsmanship/references/rule13.example.md: sha256:c139b254a037c87ceddd3c0fe24a65953d07fd427b9bd584ebb1d861577db728
-  .claude/skills/floo-testing-craftsmanship/SKILL.md: sha256:c7e529fe5f3b090a73cf7b77c65f210a5470098a5da02844d22b21b0861754a0
+  .claude/skills/floo-software-craftsmanship/references/rule14.example.md: sha256:f007c24f1c3e55f95f1d69ee0c725579b2bd0792e123f05ae3a8ab226658bf86
+  .claude/skills/floo-software-craftsmanship/references/rule15.example.md: sha256:5fb86d8087181463f607fab7c518db17af53d70a582af126743dabc53108c48f
+  .claude/skills/floo-testing-craftsmanship/SKILL.md: sha256:8a13889aaedde1954ce06d170875648f1875dccc653c7fbe627851651dc9a910
   .claude/skills/floo-testing-craftsmanship/references/rule01.example.md: sha256:d09033de2adc4ff6a923e62a78aa0afb6164a2718231d190d331290443633556
   .claude/skills/floo-testing-craftsmanship/references/rule02.example.md: sha256:4a27f34fdfc1cb1a71cc5410f9707260e438abb79be1999f31ca74f057b9a108
   .claude/skills/floo-testing-craftsmanship/references/rule03.example.md: sha256:6e813001d01ef5432f0f18b586fac43537b40d7043410edc2a0b647d26ebcda8
+  .claude/skills/floo-testing-craftsmanship/references/rule04.example.md: sha256:91c36b56ea24eea21558d0264bf68dbfc69b0181ba6433523d0cc27f27d776a0
   .claude/skills/floo-verify-precommitall/SKILL.md: sha256:57ab5b22c6badd0aeeed6a95f09d497a184b0baba41c56970487597bfe35138a
   .codex/agents/floo-coder.toml: sha256:268a06b58ebc5006cf316d9d43105fd13b35fab23b44a0534963d191ff3285ff
   .codex/agents/floo-devops.toml: sha256:20930c971e5a1d7ae98b628fe2539ef31ee87c86237f7dc6b989b8637cb0ed4f

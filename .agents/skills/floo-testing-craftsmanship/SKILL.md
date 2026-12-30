@@ -138,3 +138,45 @@ fun `given data - on load - it should emit loading then success`() = runTest {
 *See
 [references/rule03.example.md](references/rule03.example.md)
 for detailed reference cases.*
+
+______________________________________________________________________
+
+## Rule 4: A Test Must Fail When the Behavior Breaks
+
+**Description:** A test that still passes when the code is wrong protects
+nothing. For bug fixes and business logic, prove it: break the code on purpose,
+run the test, watch it fail for the expected reason, then restore the code.
+
+This is not test-first development. The test can be written after the code.
+
+**Spot it in review:** A test with no assertion, one that only checks that a mock was called, or one that would still pass if the function returned a fixed value.
+
+**❌ DON'T**
+
+```kotlin
+@Test
+fun `given a price of 100 - on check - it should be expensive`() {
+    // RUN
+    val result = isExpensive(price = 250) // still passes if >= becomes >
+
+    // ASSERT
+    assertTrue(result)
+}
+```
+
+**✅ DO**
+
+```kotlin
+@Test
+fun `given a price of 100 - on check - it should be expensive`() {
+    // RUN
+    val result = isExpensive(price = 100) // fails if >= becomes >
+
+    // ASSERT
+    assertTrue(result)
+}
+```
+
+*See
+[references/rule04.example.md](references/rule04.example.md)
+for detailed reference cases.*
