@@ -2411,7 +2411,7 @@ deployments:
   content_hash: sha256:7795b9f4cfb46f2ee17dde467015ebd2b71507357eb25cfeccd69559cbaebf80
 - kind: project-relative
   target: agent-skills
-  value: .agents/skills/floo-conventional-comments/refrences/matrix.md
+  value: .agents/skills/floo-conventional-comments/references/matrix.md
   runtime: null
   scope: project
   owners:
@@ -5948,7 +5948,7 @@ deployments:
   content_hash: sha256:7795b9f4cfb46f2ee17dde467015ebd2b71507357eb25cfeccd69559cbaebf80
 - kind: project-relative
   target: claude
-  value: .claude/skills/floo-conventional-comments/refrences/matrix.md
+  value: .claude/skills/floo-conventional-comments/references/matrix.md
   runtime: null
   scope: project
   owners:
@@ -8826,7 +8826,7 @@ local_deployed_files:
 - .agents/skills/floo-code-review-and-quality/references/taste.md
 - .agents/skills/floo-conventional-comments
 - .agents/skills/floo-conventional-comments/SKILL.md
-- .agents/skills/floo-conventional-comments/refrences/matrix.md
+- .agents/skills/floo-conventional-comments/references/matrix.md
 - .agents/skills/floo-data2viz
 - .agents/skills/floo-data2viz/SKILL.md
 - .agents/skills/floo-devops-craftsmanship
@@ -8894,7 +8894,7 @@ local_deployed_files:
 - .claude/skills/floo-code-review-and-quality/references/taste.md
 - .claude/skills/floo-conventional-comments
 - .claude/skills/floo-conventional-comments/SKILL.md
-- .claude/skills/floo-conventional-comments/refrences/matrix.md
+- .claude/skills/floo-conventional-comments/references/matrix.md
 - .claude/skills/floo-data2viz
 - .claude/skills/floo-data2viz/SKILL.md
 - .claude/skills/floo-devops-craftsmanship
@@ -8959,7 +8959,7 @@ local_deployed_file_hashes:
   .agents/skills/floo-code-review-and-quality/SKILL.md: sha256:96de0179dac066fc3314583cd3332654b484ca43b500996c95bf3c5b4b5c138d
   .agents/skills/floo-code-review-and-quality/references/taste.md: sha256:055d0c108b6ce7b82cc537f114511d32f600522de8946e64e5137b8d05003945
   .agents/skills/floo-conventional-comments/SKILL.md: sha256:7795b9f4cfb46f2ee17dde467015ebd2b71507357eb25cfeccd69559cbaebf80
-  .agents/skills/floo-conventional-comments/refrences/matrix.md: sha256:89de6d4c36c175a644c5dec7ececa96f2cf06501ebcfbe3e3cbb51aeb9610488
+  .agents/skills/floo-conventional-comments/references/matrix.md: sha256:89de6d4c36c175a644c5dec7ececa96f2cf06501ebcfbe3e3cbb51aeb9610488
   .agents/skills/floo-data2viz/SKILL.md: sha256:ba19563a2a1b2a2976aef2eddec69d9086ab4bf9fd3628e269ce17e5e2277bb4
   .agents/skills/floo-devops-craftsmanship/SKILL.md: sha256:5840209b263c0fad4a7da04ab7b2762bd87d29a3fdae3e6648c68ea5856a150f
   .agents/skills/floo-devops-craftsmanship/references/rule01.example.md: sha256:0b1fc09694d579143edfc72d10f3cc7c3426423a874b9fe6c75fc795111e46ca
@@ -9015,7 +9015,7 @@ local_deployed_file_hashes:
   .claude/skills/floo-code-review-and-quality/SKILL.md: sha256:96de0179dac066fc3314583cd3332654b484ca43b500996c95bf3c5b4b5c138d
   .claude/skills/floo-code-review-and-quality/references/taste.md: sha256:055d0c108b6ce7b82cc537f114511d32f600522de8946e64e5137b8d05003945
   .claude/skills/floo-conventional-comments/SKILL.md: sha256:7795b9f4cfb46f2ee17dde467015ebd2b71507357eb25cfeccd69559cbaebf80
-  .claude/skills/floo-conventional-comments/refrences/matrix.md: sha256:89de6d4c36c175a644c5dec7ececa96f2cf06501ebcfbe3e3cbb51aeb9610488
+  .claude/skills/floo-conventional-comments/references/matrix.md: sha256:89de6d4c36c175a644c5dec7ececa96f2cf06501ebcfbe3e3cbb51aeb9610488
   .claude/skills/floo-data2viz/SKILL.md: sha256:ba19563a2a1b2a2976aef2eddec69d9086ab4bf9fd3628e269ce17e5e2277bb4
   .claude/skills/floo-devops-craftsmanship/SKILL.md: sha256:5840209b263c0fad4a7da04ab7b2762bd87d29a3fdae3e6648c68ea5856a150f
   .claude/skills/floo-devops-craftsmanship/references/rule01.example.md: sha256:0b1fc09694d579143edfc72d10f3cc7c3426423a874b9fe6c75fc795111e46ca
