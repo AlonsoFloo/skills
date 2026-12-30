@@ -488,3 +488,98 @@ named type.
 *See
 [references/rule13.example.md](references/rule13.example.md)
 for detailed reference cases.*
+
+______________________________________________________________________
+
+## Rule 14: One Decision Lives in One Place
+
+**Description:** A business rule, a threshold or a constant is written once.
+Share it as soon as a second copy would appear. The test: if this decision
+changes, how many places must be edited? More than one means it is duplicated.
+
+Code that only looks alike is not duplication. Two pieces that can change
+independently stay separate, even when their text is identical today.
+
+Apply it to new and changed code. Mention an older duplicate at most once, and
+do not fix it without being asked.
+
+**Spot it in review:** The same limit, rate, format or condition written in two places that must stay in sync. Similar-looking code with separate reasons to change is fine.
+
+**❌ DON'T**
+
+```kotlin
+class SignUpForm {
+    fun accepts(password: String): Boolean = password.length >= 12
+}
+
+class ResetPasswordForm {
+    fun accepts(password: String): Boolean = password.length >= 12
+}
+```
+
+**✅ DO**
+
+```kotlin
+object PasswordPolicy {
+    private const val MIN_LENGTH = 12
+
+    fun accepts(password: String): Boolean = password.length >= MIN_LENGTH
+}
+```
+
+*See
+[references/rule14.example.md](references/rule14.example.md)
+for detailed reference cases.*
+
+______________________________________________________________________
+
+## Rule 15: One Level of Abstraction per Function
+
+**Description:** A function either tells the steps or does the detail of one
+step, not both. The reader should understand the function without decoding
+low-level work in the middle of the story.
+
+There is no line or complexity limit. Do not split a function that already reads
+at one level only to make it shorter.
+
+Apply it to new and changed code. Mention an older function at most once, and do
+not split it without being asked.
+
+**Spot it in review:** A function that mixes named steps with parsing, index arithmetic or formatting, or that needs comments to separate its phases. A long function that stays at one level is fine.
+
+**❌ DON'T**
+
+```kotlin
+fun importTrip(file: File): Trip {
+    val points = file.readLines().drop(1).map { line ->
+        val cells = line.split(";")
+        Point(cells[0].toDouble(), cells[1].toDouble())
+    }
+    val trip = buildTrip(points)
+    repository.save(trip)
+    return trip
+}
+```
+
+**✅ DO**
+
+```kotlin
+fun importTrip(file: File): Trip {
+    val points = parsePoints(file)
+    val trip = buildTrip(points)
+    repository.save(trip)
+    return trip
+}
+
+private fun parsePoints(file: File): List<Point> =
+    file.readLines().drop(1).map(::parsePoint)
+
+private fun parsePoint(line: String): Point {
+    val (latitude, longitude) = line.split(";")
+    return Point(latitude.toDouble(), longitude.toDouble())
+}
+```
+
+*See
+[references/rule15.example.md](references/rule15.example.md)
+for detailed reference cases.*
