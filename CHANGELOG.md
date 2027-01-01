@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.14.0](https://github.com/AlonsoFloo/skills/compare/v2.13.1...v2.14.0) (2027-01-01)
+
+
+### Features
+
+* **skills:** AI. add duplication, abstraction and failing-test rules ([#127](https://github.com/AlonsoFloo/skills/issues/127)) (@AlonsoFloo) ([cfd403b](https://github.com/AlonsoFloo/skills/commit/cfd403b3f3558e73f7111141eaa2fc246af3c17b))
+
+
+### Bug Fixes
+
+* **floo-conventional-comments:** AI. rename refrences folder to references ([#126](https://github.com/AlonsoFloo/skills/issues/126)) (@AlonsoFloo) ([c6f1fd7](https://github.com/AlonsoFloo/skills/commit/c6f1fd7eedaa1bdd9c7f7d7e895f781a5e0a59a6))
+* **skills:** AI. ignore packages inside skill folders in Renovate template ([#129](https://github.com/AlonsoFloo/skills/issues/129)) (@AlonsoFloo) ([23cc83b](https://github.com/AlonsoFloo/skills/commit/23cc83becbd7f15a4573da618108c8a0fe011f27))
+
 ## [2.13.1](https://github.com/AlonsoFloo/skills/compare/v2.13.0...v2.13.1) (2026-12-29)
 
 
