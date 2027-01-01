@@ -55,6 +55,11 @@
         "pinDigests": false
       },
       {
+        "description": "Files inside skills are hashed in apm.lock.yaml: a bump here breaks the APM audit",
+        "matchFileNames": [".apm/**", ".agents/**", ".claude/**"],
+        "enabled": false
+      },
+      {
         "matchUpdateTypes": ["patch"],
         "matchManagers": ["npm", "pip_requirements", "dockerfile", "docker-compose"],
         "groupName": "patch dependencies (automerge)",
